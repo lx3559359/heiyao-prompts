@@ -674,6 +674,24 @@
       "default": true
     },
     {
+      "work": "夫妻成长日记",
+      "name": "小野田优良",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "yurakiveli",
+      "short": "yurakiveli, a color manga illustration from Futari Ecchi",
+      "head": "yurakiveli, a color manga illustration from Futari Ecchi, a softly contoured oval face tapering to a small chin, large round violet eyes with prominent upper lashes and fine lower lashes, slender arched dark eyebrows, a small nose and compact lips, glossy near-black brown hair with broad curled locks fanning across her forehead and long straight-wavy hair down her back",
+      "form": "克·亚树近年彩色插画与单行本封面版",
+      "aliases": [
+        "Onoda Yura"
+      ],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
       "work": "寄宿日记",
       "name": "JiAh_Jia",
       "base": "Krea 2",
@@ -780,6 +798,24 @@
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "default": true
+    },
+    {
+      "work": "对魔忍浅葱3",
+      "name": "井河浅葱",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "asagiigawa3qrc",
+      "short": "asagiigawa3qrc, an animation frame from the Taimanin Asagi 3 OVA",
+      "head": "asagiigawa3qrc, an animation frame from the Taimanin Asagi 3 OVA, an adult woman with a softly tapered angular face, sharp almond-shaped green eyes, slender dark eyebrows, a narrow straight nose, long straight dark navy-blue hair with a short jagged fringe framing the eyes and two thin loose locks curving outward from the temples",
+      "form": "ZIZ《对魔忍浅葱3》OVA 版",
+      "aliases": [
+        "Igawa Asagi"
+      ],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
     },
     {
       "work": "斗破苍穹",
@@ -1246,6 +1282,47 @@
       "default": true
     },
     {
+      "work": "社团学姐",
+      "name": "朴多英",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "parkdayoungqrc",
+      "short": "parkdayoungqrc, a color webtoon panel from Circles",
+      "head": "parkdayoungqrc, a color webtoon panel from Circles, a softly rounded face tapering to a small chin, dark brown eyes with defined upper lashes, fine eyebrows, a small nose and compact lips, straight pale blonde hair with a dense fringe and shoulder-length peach-orange ends",
+      "form": "《社团学姐》后期原作彩漫版，台版江郁涵",
+      "aliases": [
+        "江郁涵",
+        "박다영",
+        "Park Dayoung"
+      ],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "社团学姐",
+      "name": "韩娜莉",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "hannariqrc",
+      "short": "hannariqrc, a color webtoon panel from Circles",
+      "head": "hannariqrc, a color webtoon panel from Circles, a softly tapered face, warm brown almond-shaped eyes with defined upper lashes, gently arched eyebrows, a small nose and soft full lips, long ash-brown hair with a near-center part and long face-framing strands",
+      "form": "《社团学姐》后期原作彩漫版，台版林映纯",
+      "aliases": [
+        "林映纯",
+        "林映純",
+        "한나리",
+        "Han Nari"
+      ],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
       "work": "美丽新世界",
       "name": "刘淑英",
       "base": "Krea 2",
@@ -1657,6 +1734,56 @@
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "default": true
+    },
+    {
+      "work": "钢铁的魔女",
+      "name": "安妮萝洁",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "annerosevajraqrc",
+      "short": "annerosevajraqrc, an animation frame from the Witch of Steel Annerose OVA",
+      "head": "annerosevajraqrc, an animation frame from the Witch of Steel Annerose OVA, an adult woman with a softly tapered face, amber-gold almond-shaped eyes, a straight narrow nose, a small defined mouth, long straight navy-black hair, dense straight bangs with pointed strands, and long pointed ears",
+      "form": "ZIZ《钢铁的魔女安妮萝洁》OVA 版",
+      "aliases": [
+        "Annerose"
+      ],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "黑兽",
+      "name": "塞蕾丝汀",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "celestinelucqrc",
+      "short": "celestinelucqrc, an animation frame from the original Kuroinu OVA",
+      "head": "celestinelucqrc, an animation frame from the original Kuroinu OVA, an adult high elf woman with a slender tapered face, green almond-shaped eyes, long straight pale blonde hair parted near the middle with loose strands framing her face, long pointed ears with small gold earrings, a green wreath of leaves and paired gold forehead ornaments",
+      "form": "《黑兽》原版 OVA 的高等精灵女王",
+      "aliases": [],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "黑兽",
+      "name": "奥尔加",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "olgadiscqrc",
+      "short": "olgadiscqrc, an animation frame from the original Kuroinu OVA",
+      "head": "olgadiscqrc, an animation frame from the original Kuroinu OVA, an adult dark elf woman with deep warm brown skin, a narrow angular face, a visible amber to reddish brown eye, very long straight black hair with heavy side-swept bangs covering the other eye, long pointed ears with small gold hoop earrings, a silver-white crested crown and a narrow silver forehead chain with violet stones and a central red gem",
+      "form": "《黑兽》原版 OVA 的暗精灵女王",
+      "aliases": [],
+      "default": true,
+      "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
+      "source": "黑曜已发布说明与本机成图验收",
+      "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
+      "head_status": "完整头部档已用原装正背面及八套换装实测。"
     }
   ]
 }
