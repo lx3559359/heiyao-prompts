@@ -818,6 +818,29 @@
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
     },
     {
+      "work": "恋爱任务",
+      "name": "都艺恩",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "do_yeeun_lovequest",
+      "aliases": [
+        "都藝恩",
+        "도예은",
+        "Do Ye-eun",
+        "Do Yeeun",
+        "Love Quest",
+        "러브 퀘스트"
+      ],
+      "default": true,
+      "form": "QRQ 正篇成年职场版，低髻及长披发两种原作造型",
+      "short": "do_yeeun_lovequest, Korean webtoon illustration.",
+      "head": "do_yeeun_lovequest, Korean webtoon illustration. An adult woman with a softly tapered oval face, a slim jaw and small pointed chin, deep gray-green almond-shaped eyes with defined upper lash lines, slender dark arched eyebrows, a narrow nose and softly defined pink lips. Her blue-black hair has a slightly off-center part with a long curved front lock crossing her right eye and a finer loose strand along the opposite cheek.",
+      "short_status": "同种子中性头像实测可识别窄下颌、灰色系眼睛和遮眼前发。未指定发型时，这张有长侧发与低髻混合。",
+      "head_status": "同种子中性头像实测蓝黑发和低髻更清楚，九张原装与换装均逐张核对。指定低髻或完全披发时，建议在场景中另写造型。",
+      "advisory": "低髻可追加 a dark coiled low bun with loose cheek-framing strands。披发可追加 long loose blue-black hair with softly curved ends。眼镜和耳饰按具体造型另加。",
+      "source": "黑曜已验收角色 LoRA v001"
+    },
+    {
       "work": "斗破苍穹",
       "name": "丹晨",
       "base": "Krea 2",
