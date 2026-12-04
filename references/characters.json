@@ -800,6 +800,139 @@
       "default": true
     },
     {
+      "work": "富家女姐姐",
+      "name": "何宥拉",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "heoyurafqn",
+      "aliases": [
+        "宥拉",
+        "허유희"
+      ],
+      "short": "heoyurafqn, Korean webtoon illustration",
+      "head": "heoyurafqn, Korean webtoon illustration, a mature adult woman with an oval face that tapers toward the chin, narrow violet almond eyes with defined outer lashes, softly angled dark brows, a neat straight nose, full rose lips, and long dark plum-black hair in loose S waves with a near-center part",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先在身份近景和多人图使用完整档，明确梅紫黑长波浪，避免与娜莉的蓝黑直发混淆。",
+      "short_status": "近景呈现近中分及深色波浪长发，发色与虹膜偏棕。",
+      "head_status": "梅紫黑 S 卷、近中分和紫色眼可辨。侧脸同样保留长卷与发色。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "徐娜莉",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "seonarifqn",
+      "aliases": [
+        "娜莉",
+        "서나리"
+      ],
+      "short": "seonarifqn, Korean webtoon illustration",
+      "head": "seonarifqn, Korean webtoon illustration, an adult woman with a tapered oval face, a small pointed chin, narrow pink-violet almond eyes with dark outer lashes, dark brows, a small nose, and long smooth blue-black hair with straight wispy bangs and longer cheek strands",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "近景优先完整档的蓝黑长直发、轻薄刘海和粉紫眼。需要高马尾时另写束发，并核对鞋和发顶边距。",
+      "short_status": "长发和刘海可辨，暗棕色与松散波动偏离蓝黑长直发。",
+      "head_status": "蓝黑长发、轻薄刘海、粉紫眼更接近参考。原造型另指定高马尾后正常呈现。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "徐家姐妹的母亲",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "seomotherfqn",
+      "aliases": [
+        "徐家母亲",
+        "서 자매의 어머니"
+      ],
+      "short": "seomotherfqn, Korean webtoon illustration",
+      "head": "seomotherfqn, Korean webtoon illustration, a mature woman with a long softly tapered oval face, calm almond-shaped amber-brown eyes, neat tapered brows, a slender nose, muted rose lips, and long chestnut hair with a deep side part and a broad sweep over one eye",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "近景要锁深侧分和遮一侧眼的发束。换装出全身时把鞋、站姿和边距写在最前。",
+      "short_status": "棕色长发、深侧分和轻微遮眼可辨，近景脸部轮廓较柔和。",
+      "head_status": "在同种子下维持深侧分、掠过单眼的发束与棕色眼，侧脸样本可看清轮廓。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "徐荷莉",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "seoharifqn",
+      "aliases": [
+        "荷莉",
+        "서하리"
+      ],
+      "short": "seoharifqn, Korean webtoon illustration",
+      "head": "seoharifqn, Korean webtoon illustration, a gentle adult woman with a softly tapered oval face, warm reddish-brown almond eyes, softly arched brown brows, a small softly defined nose, a delicate rosy mouth, and a chestnut-brown shoulder-grazing bob with layered wispy bangs",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先使用短档。需要贴近参照中的不同束发造型时，只改提示词里的发型段。",
+      "short_status": "仅角色词和画风的近景已呈现栗棕及肩波波头、薄刘海和暖棕眼。",
+      "head_status": "完整档保留栗棕发色和及肩短发，侧脸样本仍维持波波头的轮廓。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "郁涵",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "geumbadafqn",
+      "aliases": [
+        "筱涵",
+        "금바다"
+      ],
+      "short": "geumbadafqn, Korean webtoon illustration",
+      "head": "geumbadafqn, Korean webtoon illustration, an adult woman with a soft oval face and a gently tapered chin, bright violet-pink eyes, slender light brown brows, a small nose, soft peach-rose lips, and long golden-blonde hair with a center part and loose side strands",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档锁定金色中分和紫粉眼。出全身时给双脚留地面空间，要求严格侧脸时另指定 90°。",
+      "short_status": "短档近景呈现中分长发，发色偏深棕，瞳色偏暖棕，原作金发和紫粉瞳辨识度低。",
+      "head_status": "完整档在同种子下恢复金色中分长发和紫粉眼，侧脸样本呈四分之三视角。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "铭宇",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "baeminwoofqn",
+      "aliases": [
+        "銘宇",
+        "배민우"
+      ],
+      "short": "baeminwoofqn, Korean webtoon illustration",
+      "head": "baeminwoofqn, Korean webtoon illustration, a young adult man with a straight angular jaw, medium brown narrow-set almond eyes, dark straight brows, a straight bridge, a relaxed narrow mouth, and straight dark brown hair with a low side-swept fringe and a rounded crown",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "单人写短档可得到男主短发轮廓，细看眼型和下颌用完整头部档。",
+      "short_status": "同种子近景中棕色短发和碎刘海可辨，眼神偏柔，下颌线比参考柔和。",
+      "head_status": "侧掠短发、较窄棕眼与棱角下颌更接近参考，侧脸有独立结果。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "铭宇的母亲",
+      "base": "Krea 2 RAW",
+      "version": "v002",
+      "trigger": "baemotherfqn",
+      "aliases": [
+        "铭宇母亲",
+        "배민우의 어머니"
+      ],
+      "short": "baemotherfqn, Korean webtoon illustration",
+      "head": "baemotherfqn, Korean webtoon illustration, a mature woman with a gently elongated oval face, defined cheeks, long lifted almond eyes in reddish brown, softly arched dark brown brows, a straight narrow nose, rosy lips, and long chocolate-chestnut hair in loose waves with a near-center part",
+      "form": "Krea 2 RAW 单角色 LoRA，2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整头部档。保留巧克力栗棕近中分长波浪及上挑眼型，与徐家姐妹母亲的深侧分遮单眼发束区分。短档生成后检查气泡与文字。",
+      "short_status": "短档近景的巧克力栗棕长波浪、近中分和暖棕眼可辨，固定种子样张带出了原漫画式对话气泡。",
+      "head_status": "同种子的完整档保留近中分长波浪、狭长上挑棕眼和偏长椭圆脸，画面没有对白气泡。侧脸样本为四分之三视角。",
+      "source": "本机单角色最终权重和定种子图像验收",
+      "default": true
+    },
+    {
       "work": "对魔忍浅葱3",
       "name": "井河浅葱",
       "base": "Krea 2",
