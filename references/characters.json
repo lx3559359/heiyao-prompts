@@ -1439,6 +1439,139 @@
     },
     {
       "work": "社团学姐",
+      "name": "全载熙",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "jeonjaeheeqrc",
+      "aliases": [
+        "Jeon Jaehee",
+        "전재희"
+      ],
+      "short": "jeonjaeheeqrc, Korean webtoon illustration",
+      "head": "jeonjaeheeqrc, Korean webtoon illustration, youthful oval face with a softly pointed chin, brown eyes, dark chestnut hair with a smooth divided fringe and short face-framing strands",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "建议完整档。视同版本参考补低束发或长直棕发，可按需明确领口。",
+      "short_status": "短档保留深棕发、棕眼和窄下颌，发尾缩短，前额刘海较整齐。",
+      "head_status": "头像保留深棕色、棕眼和脸侧发束。侧面可辨低束发，正面发长偏短。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "刘小冉",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "yooeunheeqrc",
+      "aliases": [
+        "Yoo Eunhee",
+        "유은희"
+      ],
+      "short": "yooeunheeqrc, Korean webtoon illustration",
+      "head": "yooeunheeqrc, Korean webtoon illustration, soft youthful oval face with a narrow lower jaw, cool purple-gray eyes and defined upper lashes, straight burgundy hair with a broad blunt fringe, long burgundy lengths framing her cheeks",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档。换装全身可复用复测构图和种子。",
+      "short_status": "短档保留酒红色及齐刘海，发尾缩到肩附近，眼型接近。",
+      "head_status": "补足较长的酒红发束和紫灰眼。头发仍比参考格稍短。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "团建问答主持女社员（姓名待定）",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "cluborganizerqrc",
+      "aliases": [
+        "团建问答主持女社员"
+      ],
+      "short": "cluborganizerqrc, Korean webtoon illustration",
+      "head": "cluborganizerqrc, Korean webtoon illustration, softly oval face with a round chin, dark gray eyes with curved upper lashes, long dark hair with a middle part and smooth face-framing lengths",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档。角色用团建问答主持这一身份辨识，正式姓名仍待核。",
+      "short_status": "深色头发保留。短档发长及发缝有变化，原作中分成了斜刘海。",
+      "head_status": "匹配参考的深发、中分、两侧波浪，以及略收窄下颌。眼睛在样图中比原作更圆。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "妍雅",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "yeonaqrc",
+      "aliases": [
+        "Yeonah",
+        "연아"
+      ],
+      "short": "yeonaqrc, Korean webtoon illustration",
+      "head": "yeonaqrc, Korean webtoon illustration, softly rounded youthful face with a small chin, large gray-brown eyes behind thin round silver glasses, dark brown hair in a high bun with a dense straight fringe and short curved strands beside the cheeks",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "还原原作优先完整档。全身可复用第二次复测的机位和辅助风格设置。",
+      "short_status": "短档出现短层次黑发，圆眼镜和高发髻均未保留。",
+      "head_status": "完整档正面与侧面均复现黑色高发髻、齐刘海、脸侧两束及圆眼镜。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "安智英",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "anjiyoungqrc",
+      "aliases": [
+        "An Jiyoung",
+        "안지영"
+      ],
+      "short": "anjiyoungqrc, Korean webtoon illustration",
+      "head": "anjiyoungqrc, Korean webtoon illustration, soft oval face, brown-gray eyes, a straight brow-length chestnut-brown fringe, smooth dark brown hair with softly inward-curved ends framing the cheeks",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档。全身用带墨线描述的复测提示与机位，保留 0.90 角色 LoRA。",
+      "short_status": "保留齐刘海、灰棕眼与深棕发。发尾较原画短，脸侧弧线稍散。",
+      "head_status": "齐刘海、深灰棕发、下颌轮廓和及肩内扣的发梢更接近原画。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "宋妍宇",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "songyeonwooqrc",
+      "aliases": [
+        "Song Yeonwoo",
+        "송연우"
+      ],
+      "short": "songyeonwooqrc, Korean webtoon illustration",
+      "head": "songyeonwooqrc, Korean webtoon illustration, narrow softly oval face, pale lavender eyes, long light lavender hair, a light fringe and side sections that frame her face",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档，尤其是银淡紫发色与长度须保持时。",
+      "short_status": "浅淡发色和分束刘海可辨，短档偏灰棕且发长明显缩短。",
+      "head_status": "辨识到银淡紫长发、淡紫眼及前额分束，侧面发色接近原作。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "朴世允（音译）",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "parkseyoonqrc",
+      "aliases": [
+        "Park Seyoon",
+        "朴世允",
+        "박세윤"
+      ],
+      "short": "parkseyoonqrc, Korean webtoon illustration",
+      "head": "parkseyoonqrc, Korean webtoon illustration, narrow oval face with a tapered chin, burgundy eyes with dark upper eyelashes, long nearly black hair with a straight rounded fringe and longer curved side locks, round dark glasses when worn, with a low side ponytail tied with a muted purple scrunchie in some scenes",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "带眼镜的版本优先完整档。还原第 168 话披发时用原服复测提示。入训含 22 张原作和 8 张参考补图。",
+      "short_status": "深发、齐刘海、脸侧长束与细长下颌可辨。短档发长偏短，未自动戴眼镜。",
+      "head_status": "深色长发、圆黑框眼镜、低侧马尾和紫色发圈可辨，完整档稳定带出眼镜造型。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
       "name": "朴多英",
       "base": "Krea 2",
       "version": "v001",
@@ -1456,6 +1589,153 @@
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "社团学姐",
+      "name": "李毅杰",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "jeonjaewooqrc",
+      "aliases": [
+        "Jeon Jaewoo",
+        "전재우"
+      ],
+      "short": "jeonjaewooqrc, Korean webtoon illustration",
+      "head": "jeonjaewooqrc, Korean webtoon illustration, youthful male face with a softly tapered jaw and rounded chin, dark brown eyes, straight dark brows, short dark brown hair with a soft rounded crown and separated forehead fringe, neatly shortened hair around the ears",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "短档可用。近景需要锁定颌线和短鬓时用完整档。",
+      "short_status": "正面短档保留深棕短发、分束前发和柔和下颌。正面发缝比参考更明显。",
+      "head_status": "保留圆顺发顶、短鬓和棕眼。侧脸的发缘和下颌接近原作。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "李毅杰的母亲",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "jaewoomotherqrc",
+      "aliases": [],
+      "short": "jaewoomotherqrc, Korean webtoon illustration",
+      "head": "jaewoomotherqrc, Korean webtoon illustration, mature oval face with soft cheeks, dark brown eyes, dark brown hair parted off-center with loose front strands curving around the face",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "头部可先用短档，需要保持成熟面部特征时用完整档。入训含 8 张原作和 17 张参考补图。",
+      "short_status": "保留偏分深栗棕及肩发、暖棕眼和成熟面部轮廓。",
+      "head_status": "偏分的长脸侧发束、弧形眉和柔和眼型更接近第 200 话。出图含轻微半写实质感。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "李舒欣",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "kangsooyeonqrc",
+      "aliases": [
+        "Kang Sooyeon",
+        "강수연"
+      ],
+      "short": "kangsooyeonqrc, Korean webtoon illustration",
+      "head": "kangsooyeonqrc, Korean webtoon illustration, softly oval face with a fine chin, violet eyes with long upper lashes, a small beauty mark below the right eye, straight violet bangs and long purple hair shading toward muted burgundy at the ends",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档以锁定紫红发尾和眼下细节。",
+      "short_status": "可见紫发与齐刘海。紫红发尾和眼下痣在短档较弱。",
+      "head_status": "长紫发渐变、紫眼和眼下小痣可辨，发长更接近原作。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "林佳瑜",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "kimgaeulqrc",
+      "aliases": [
+        "Kim Gaeul",
+        "김가을"
+      ],
+      "short": "kimgaeulqrc, Korean webtoon illustration",
+      "head": "kimgaeulqrc, Korean webtoon illustration, softly rounded cheeks narrowing to a small chin, large warm brown eyes, light brown brows, warm light brown hair with a rounded wispy fringe and long face-framing sections",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档。全身比例异常时使用复测图的辅助风格关闭设置，角色 LoRA 仍为 0.90。",
+      "short_status": "暖浅棕发色与薄刘海可辨，短档发尾变短，发量偏少。",
+      "head_status": "保留暖浅棕长发、薄刘海和棕眼。完整档侧面接近参考的脸侧发束。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "浅金发女同事（姓名待定）",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "blondeofficeqrc",
+      "aliases": [
+        "浅金发女同事"
+      ],
+      "short": "blondeofficeqrc, Korean webtoon illustration",
+      "head": "blondeofficeqrc, Korean webtoon illustration, rounded oval face with warm gray-brown eyes, shoulder-length light blonde hair and a layered fringe, with soft inward curves at the ends",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "短档可用。要增强肩长内扣和发尾轮廓时用完整档。入训含 12 张原作和 13 张参考补图。",
+      "short_status": "短档保留肩长浅金发、带层次的刘海及暖灰棕眼，发色略偏浅。",
+      "head_status": "发尾内扣、肩长轮廓和脸侧发束更明显，刘海层次与原作一致。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "白佳贞",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "baekgainqrc",
+      "aliases": [
+        "Baek Gain",
+        "백가인"
+      ],
+      "short": "baekgainqrc, Korean webtoon illustration",
+      "head": "baekgainqrc, Korean webtoon illustration, softly tapered face with defined upper lashes and violet-gray eyes, deep plum hair with a brow-length fringe and long sides around the face, two slim crossed hairpins beside the bangs when visible",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "建议完整档。使用原作低扎发版本时另写束发。",
+      "short_status": "齐刘海和深发成立，发色偏棕、发长偏短，交叉发夹未出。",
+      "head_status": "梅紫色发、紫灰眼和两根交叉发夹可辨。头像梳成披发。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "长黑发女同事（姓名待定）",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "longhairofficeqrc",
+      "aliases": [
+        "长黑发女同事"
+      ],
+      "short": "longhairofficeqrc, Korean webtoon illustration",
+      "head": "longhairofficeqrc, Korean webtoon illustration, soft oval face, dark gray eyes, long straight black hair parted at the middle with long face-framing sections",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档。短档会明显缩短头发。入训含 12 张原作和 14 张参考补图。",
+      "short_status": "中分黑发和成熟椭圆脸可辨，短档把很长的头发缩短至耳下。",
+      "head_status": "中分长直黑发、窄下颌和深灰眼可辨。侧面长发保持，便于与浅金发同事区分。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "陈钰琳",
+      "base": "Krea 2 RAW",
+      "version": "v001-单角色",
+      "trigger": "leeyerinqrc",
+      "aliases": [
+        "Lee Yerin",
+        "이예린"
+      ],
+      "short": "leeyerinqrc, Korean webtoon illustration",
+      "head": "leeyerinqrc, Korean webtoon illustration, mature oval face with a softly tapered jaw, gray-green eyes with defined upper lashes, a narrow nose, dark green hair with a dense brow-length fringe and long side lengths",
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "advisory": "优先完整档。需要无字全身可复用该复测提示，黑背心可单独加强。",
+      "short_status": "保留深绿发和齐刘海，发尾略短，眼睛偏棕灰。",
+      "head_status": "灰绿眼、暗绿发与较长脸侧发束可辨。",
+      "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
     },
     {
       "work": "社团学姐",
