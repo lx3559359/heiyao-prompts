@@ -231,6 +231,21 @@
     },
     {
       "work": "仙逆",
+      "name": "青霜",
+      "base": "Krea 2",
+      "version": "v001",
+      "trigger": "xnqingshuangvex",
+      "short": "xnqingshuangvex, 3D Chinese animation frame. Smooth long chestnut-brown half-up hair, horizontally narrow turquoise-green eyes and a flat pale-turquoise forehead design with broad outward-spreading side lobes and a short central downward tip.",
+      "head": "xnqingshuangvex, 3D Chinese animation frame. A softly tapered oval face with slender cheek planes and a small pointed chin. Her turquoise-green eyes are horizontally long almond shapes with shallow vertical openings; the upper lids cover the tops of the irises. Fine gently curved brown eyebrows, dark upper lashes concentrated at the outer corners, subtle lower lashes, lavender-pink eye shadow, a slender straight nose with a small defined tip, and compact mauve-pink lips with subdued gloss. Smooth long chestnut-brown hair is partly pinned back close to the head, with two narrow swept face-framing locks and straight loose lengths behind. Small pale turquoise curved leaf-and-crescent ornaments sit beside the ears with short teardrop ends, linked by several fine silver bead-chain rows around the back of the head. A flat pale-turquoise forehead design has broad outward-spreading side lobes and a short narrow central downward point, lying low across the forehead rather than forming separate tall leaves. Soft cyan light is diffuse around the outer eye corners and upper temples, with pale natural skin over the lower cheeks.",
+      "form": "动画棕色半束长发、绿眼、平展青色额纹与薄荷白衣版本",
+      "advisory": "用户于2026-12-05确认当前权重与头部效果满足验收并授权发布，保留额纹常呈竖向叶片、脸眼比例、颊部青纹及饰件几何差异。20张原候选和本轮12张成年换装候选均已查看。发布保留3张原装，选用完整头部档生成的6张丝袜、夸张大胸换装；衣服、鞋靴和道具有响应，头饰、耳饰及部分肩腰青纹仍会残留。原作完整全身、背面和鞋履缺少充分参考，现代换装不证明原装细节。",
+      "short_status": "精简辅助短档16号已实际出图；绿眼可辨，额纹、脸眼比例与颊纹仍有差异。用户确认按当前效果验收发布。纯角色词加画风会偏棕眼，默认保留已实测辅助描述。",
+      "head_status": "完整头部档14、15号原装及31至36号成年丝袜换装已实际出图。额纹、绿眼、长发与卷曲饰件可辨，但具体几何、脸眼比例和颊纹仍有差异；部分原饰件和青色花纹残留。用户确认按当前效果发布。",
+      "source": "当前最终权重逐图测试及用户于2026-12-05明确确认按当前效果验收发布",
+      "default": true
+    },
+    {
+      "work": "仙逆",
       "name": "韵萌",
       "base": "Krea 2",
       "version": "v001",
