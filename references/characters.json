@@ -17,6 +17,24 @@
       "short_status": "纯短档未通过珠帘保持；当前辅助短档已实测恢复珠帘并用于六套普通换装。",
       "head_status": "完整头部档已实测原装斜侧、侧向与现代高领毛衣半身；保留饰件细节差异说明。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "兰若",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnlanruovex",
+      "short": "xnlanruovex, 3D Chinese animation frame. Long dark hair and a silver beaded eye veil covering both eyes.",
+      "head": "xnlanruovex, 3D Chinese animation frame. A softly tapered oval face with a small defined chin, a straight slender nose and rose-red lips. Both eyes are fully covered by an eye veil formed from two parallel narrow silver filigree bands with white beads, with small pearl drops hanging from the lower band over the upper cheeks and nose. Long dark brown-black hair is parted near the center, with broad swept side locks framing the cheeks and the rest flowing down her back. A silver-blue crown rises above the gathered upper hair, with a blue central stone and long hanging bead chains; a delicate silver forehead ornament sits above the eye veil.",
+      "aliases": [
+        "Lan Ruo"
+      ],
+      "form": "动画洛河门原装；银色遮眼珠帘、银蓝头冠与白蓝衣版本",
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -32,6 +50,22 @@
       "short_status": "纯短档头像身份可辨，眼色与额饰计数有偏差。默认辅助短档增加长直深发、金琥珀眼和脸侧长束，已实际查看头像及六套自然比例换装；保留原毛领和大冠残留的限制。",
       "head_status": "完整头部档已实际测试头像、三张原装及13号毛衣半身，脸发、金眼和大冠可辨；冠饰羽眼、绿石数量、垂饰及材质存在差异，不宣称逐件复刻。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "凤栾",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnfengluanvex",
+      "short": "xnfengluanvex, 3D Chinese animation frame. Long straight dark brown hair, amber-gold eyes and two long straight locks beside the cheeks.",
+      "head": "xnfengluanvex, 3D Chinese animation frame. A long oval face with a firm tapered jaw and small pointed chin, amber-gold almond eyes with darker outer iris rings, dense dark upper lashes, reddish-brown eye shadow, long nearly straight dark eyebrows, a narrow straight nose with a softly rounded tip and compact deep rose-red lips. Long glossy dark brown hair has a near-center part with two long straight cheek-framing locks and long loose back lengths. A very large gold peacock-inspired crown has a high central pierced crest, outward horizontal side arms, thin circular arches extending behind the head and long curved peacock-feather-shaped ornaments. Many fine gold strands with small green teardrop stones hang from the crown sides. Two green teardrop jewels in gold settings lie vertically above the forehead with a short small gold fringe below the lower jewel.",
+      "aliases": [],
+      "form": "动画白金黄衣装；深棕长直发、金琥珀眼、巨大金色孔雀冠与绿色垂饰版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -47,6 +81,22 @@
       "short_status": "纯短档眼色偏红；当前中性短档已实际用于07d户外装、10d运动装和12c工坊装复测，保留蓝紫眼、高马尾与可辨脸部，允许原金属头饰被新饰品替换。",
       "head_status": "完整头部档已实际测试正面、斜侧及侧向原装，银色额坠、高马尾与蓝紫眼可辨；发束、发冠、耳饰和额坠细纹会变化，部分近景裁到头饰上缘。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "周紫虹",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnzhouzihongvex",
+      "short": "xnzhouzihongvex, 3D Chinese animation frame. Long charcoal-black hair in a high ponytail and blue-violet eyes.",
+      "head": "xnzhouzihongvex, 3D Chinese animation frame. A long narrow oval face with a small pointed chin, horizontally elongated blue-violet eyes, thin gently arched charcoal eyebrows, dark upper lashes, muted pink-purple eye shadow, a long straight slender nose and compact muted mauve lips. Long charcoal-black hair is gathered into a high ponytail, with a central part and long separated face-framing locks. A tall narrow silver hair ornament fixes the ponytail. A fine silver chain follows the center part and ends in an ornate symmetrical silver leaf-shaped pendant on the lower forehead, with small fine dangling silver earrings.",
+      "aliases": [],
+      "form": "动画深色高马尾、蓝紫眼、银额坠与灰白银肩饰黄垂带版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -62,6 +112,22 @@
       "short_status": "纯短档首张带伪文字，排除；当前中性短档已用于六套普通换装复测，保留儿童身份、刘海与双髻，记录发饰残留及冬装幼态差异。",
       "head_status": "完整头部档已实际测试正面、斜侧与侧向原装半身；头饰及衣装纹样会变化，眼型略更圆，不宣称逐细节完全一致。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "周茹",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnzhouruvex",
+      "short": "xnzhouruvex, 3D Chinese animation frame. A child girl with straight dark brown bangs and two round side buns.",
+      "head": "xnzhouruvex, 3D Chinese animation frame. A child girl with a soft rounded oval face, small rounded chin, large warm reddish-brown eyes, fine straight brown eyebrows partly hidden by blunt bangs, natural upper lashes, a small short nose and small soft red lips. Straight dark brown hair forms a neat blunt fringe across the forehead and two rounded side buns, with looped hair hanging below the buns and short fine locks near the ears. Pale blue leaf-shaped ornaments sit above the outer sides of the buns, with small gold fastenings.",
+      "aliases": [],
+      "form": "动画儿童周茹，齐刘海、双侧圆髻、蓝色叶形头饰与白蓝长袍版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -77,6 +143,22 @@
       "short_status": "纯角色词已出图但眼色偏棕；当前中性短档包含已实测的灰眼、黑发环髻及红色眼妆描述，用于六套普通换装。未强制要求原额坠，但原额坠仍可能出现。",
       "head_status": "完整头部档已实际测试正面、斜侧与侧向原装；灰色虹膜、前发束、环髻与红眼妆可辨，头饰细节和发髻轮廓会变化，部分近景裁到发髻上缘。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "墨云",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnmoyunvex",
+      "short": "xnmoyunvex, 3D Chinese animation frame. Long black hair in a tall half-up looped bun and red winged eye makeup. Cool dark gray eyes.",
+      "head": "xnmoyunvex, 3D Chinese animation frame. A pale slender oval face tapering to a small rounded chin, cool dark gray almond-shaped eyes, slender softly curved dark eyebrows, dark upper lashes, strong red winged eye makeup, a straight narrow nose and compact rose-red lips. Black hair is gathered into a tall looped top bun above long loose back hair, secured by a red-and-gold band. Two separated wispy front locks curve down over the forehead with loose strands beside the ears. A thin gold chain follows the center hair part and ends in a small ornate gold pendant on the middle of the forehead.",
+      "aliases": [],
+      "form": "动画黑色高环髻、红色眼妆、金色额坠与浅青白衣版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -92,6 +174,22 @@
       "short_status": "纯短档头像身份可辨但眼色偏灰紫。默认辅助短档明确银白层次半束发、灰蓝眼和额心红纹，已测试头像及六套普通自然比例换装，仍有小金冠或颈饰残留。",
       "head_status": "完整头部档已测试头像、三张原装和毛衣半身；初轮13额外生成颊纹，13b追加平整脸颊与额心限定后去掉。近景建议沿用13b完整例句，额纹、眼色冷暖、冠饰和小细节仍可能变化。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "姚冰云",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnyaobingyunvex",
+      "short": "xnyaobingyunvex, 3D Chinese animation frame. Long silver-white half-up hair with layered swept bangs, cool gray-blue eyes and a small symmetrical dark-red flame-petal marking on the forehead.",
+      "head": "xnyaobingyunvex, 3D Chinese animation frame. A softly tapered heart-shaped oval face with a small pointed chin, cool gray-blue almond eyes with dark outer rings, fine dark-gray upper lashes, soft coral-brown eye shadow, pale gray gently angled eyebrows, a straight slender nose and compact muted rose lips. Long silver-white hair is parted slightly off center, with layered sweeping forehead locks, outward-curving short temple ends and long straight back lengths gathered half up. A small symmetrical red flame-petal marking rests between and above the eyebrows, with tiny red points to either side. A tall narrow gold openwork crown with upward flame-like tips and a small red stone fixes the gathered upper hair, with slender gold side pins visible behind the head.",
+      "aliases": [],
+      "form": "动画粉白高领衣装；银白半束长发、灰蓝眼、额心红色火瓣纹与金冠版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -107,6 +205,22 @@
       "short_status": "原角色字串在本固定配置中反复生成角标，未通过。默认省去xnyaoxixuevex，使用深色半束发、红眼和分支红纹短描述；已实测新头像及六套换装，未见原角标，需接受红纹范围和小饰件差异。",
       "head_status": "完整头部档同样省去xnyaoxixuevex，已实际测试新头像、三张原装和13b毛衣半身；脸发、红眼、宽冠和额链可辨，细饰及红纹范围存在差异，不宣称逐件完全还原。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "姚惜雪",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnyaoxixuevex",
+      "short": "3D Chinese animation frame. Long dark brown-black half-up hair, vivid red irises and fine reddish branching vein-like marks around the eyes.",
+      "head": "3D Chinese animation frame. A long tapered oval face with a narrow chin, elongated vivid red eyes, dark long upper lashes, muted red-purple eye shadow and fine branching reddish vein-like marks around the inner and outer eye corners. Dark softly angled eyebrows, a long straight narrow nose and compact dark brick-red lips define the exposed face. Long dark brown-black hair is swept away from a near-center part into a high half-up arrangement with a rounded gathered crown and broad curved temple sections, thin separate cheek-framing locks and loose back lengths. A wide gold-and-silver openwork crown has a tall central flame-like crest with a red stone and long outward-curving horizontal side pieces ending in strings of small red beads. A fine silver forehead chain carries a small diamond-shaped silver fitting and one tiny red drop below it. Gold loop earrings end in pale blue-white tapered drops.",
+      "aliases": [],
+      "form": "动画白红高领衣装；深色高半束发、红瞳与眼周红色分支纹路状态、银金红冠饰版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -122,6 +236,22 @@
       "short_status": "默认纯短档“xnlimuwanvex, 3D Chinese animation frame.”已实际测试头像与13号普通换装全身，保持可辨身份。另有不强制原头饰的中性长发辅助短句用于其余换装测试。",
       "head_status": "完整头部档已做正面、斜侧与侧向原装实测，保留长发、面部和蓝色花饰；细小饰件、发髻高度和眼色在光照下会变化，不宣称逐细节完全一致。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "李慕婉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnlimuwanvex",
+      "short": "xnlimuwanvex, 3D Chinese animation frame.",
+      "head": "xnlimuwanvex, 3D Chinese animation frame. A softly tapered oval face with a small rounded chin, warm brown almond-shaped eyes, fine gently curved dark eyebrows, long dark upper lashes, rose-pink eye shadow, a straight narrow nose and compact glossy rose-red lips. Long dark brown-black hair is parted near the center, swept back into a high half-up arrangement with loose back lengths and thin cheek-framing strands. Small pale-blue floral ornaments with fine silver bead accents sit at the sides of the pinned hair. Long narrow silver chain earrings hang beside the jaw.",
+      "aliases": [],
+      "form": "动画早期蓝白衣、深色半束长发、蓝色花饰与长银耳饰版本",
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -137,6 +267,22 @@
       "short_status": "纯短档01号出现可读角色词角标，未通过；当前辅助短档02号和六套普通换装已实际查看，保留高半束长发与灰棕眼描述，并记录原饰件残留。",
       "head_status": "完整头部档已实际测试头像、三张原装视角及13号毛衣换装半身。脸发和银红头饰可辨，细节与裁切有差异，不宣称逐件完全还原。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "柳眉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnliumeivex",
+      "short": "xnliumeivex, 3D Chinese animation frame. Long charcoal-black hair in a high half-up arrangement, long cheek-framing locks and muted gray-brown almond-shaped eyes.",
+      "head": "xnliumeivex, 3D Chinese animation frame. A narrow softly tapered oval face with a small pointed chin, muted gray-brown elongated almond eyes, dark long upper lashes, pink-red eye shadow, fine angled dark eyebrows, a long straight slender nose and compact glossy crimson lips. Long charcoal-black hair has a near-center part with a soft M-shaped hairline, long separate strands alongside the cheeks and a tall half-up knot above the crown. An open silver crown shaped like pointed branching leaves holds red oval stones and small pearl-like beads. Long red ribbons descend from the side ornaments. A delicate silver chain crosses the forehead and carries a central small red teardrop stone with a tiny silver drop below it. Long silver earrings have round pale bead and red stone details.",
+      "aliases": [],
+      "form": "动画粉白高领宫装；深色高半束长发、银红冠饰、红色飘带与额链版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -152,6 +298,22 @@
       "short_status": "原识别字串在本固定配置中反复形成可读角标，未通过。默认例外：保留LoRA并省去xnchenglingvex，使用已测试的发型、棕眼及额心花瓣短描述；新头像与六套换装未见原字串角标。短档饰件可能偏绿金。",
       "head_status": "完整头部档同样省去xnchenglingvex，已实际测试新头像、三张原装和13b毛衣半身；蓝花、双环髻、珠链和额心花瓣可辨，未见原字串角标，细节与裁切存在差异。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "程灵",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnchenglingvex",
+      "short": "3D Chinese animation frame. Long dark brown hair with two tall looped upper buns, separate cheek-framing locks, warm brown eyes and a small red-and-gold petal motif at the center of the forehead.",
+      "head": "3D Chinese animation frame. A soft heart-shaped oval face with rounded cheeks and a small tapered chin, wide warm-brown almond eyes with a rounded lower contour, fine dark upper lashes, subdued pink eye shadow, gently curved brown eyebrows, a straight small nose with a soft rounded tip and compact rose-pink lips. Long dark brown hair has a near-center part, two short curved forehead sections and long loose cheek-framing strands. Two tall looped upper buns and rounded side hair rolls lead into long back sections, each gathered farther down by pale-blue ribbons. Pale-blue floral and leaf-shaped ornaments with small silver details and fine beaded chains decorate the side buns. A small red-and-gold motif made of upright petals sits on the central forehead; long fine silver-blue ornaments hang beside the ears.",
+      "aliases": [],
+      "form": "动画蓝白高领宫装；深棕双高环髻、蓝花珠链与红金额心花瓣版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -167,6 +329,22 @@
       "short_status": "纯短档头像可辨，但纯短档换装14漏掉半面具，未通过。当前默认辅助短档保留发型、眼色及右侧半面具，已测试头像与六套比例复测换装；自然身形仍需配套比例控制句。",
       "head_status": "完整头部档已实际测试头像、三张原装视角及13号毛衣换装半身，脸发与右侧半面具可辨；额上花羽、珠链和面具细纹存在差异，不宣称完全复刻。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "紫芯",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnzixinvex",
+      "short": "xnzixinvex, 3D Chinese animation frame. Dark brown hair swept into a high updo with long back lengths, smoky gray-brown eyes, and a silver-purple filigree half mask surrounding her right eye and covering her right cheek, on the viewer-left side in a frontal view.",
+      "head": "xnzixinvex, 3D Chinese animation frame. A long tapered oval face with a small pointed chin, smoky gray-brown almond eyes, thin gently arched dark brows, dark upper lashes, muted wine-pink eye shadow, a straight slender nose and compact dusty-rose lips. Glossy dark brown hair is swept back from a near-center part into a high arrangement, with long back lengths and thin face-framing strands. A sculpted openwork silver-purple half mask shaped like layered butterfly wings surrounds the right eye and covers the right cheek, on the viewer-left in a frontal view, with a visible eye opening and a small purple stone in the lower filigree. A tall magenta feather-like floral ornament with fine silver fittings sits above the gathered hair; fine white-bead chains descend behind and beside the head. Small silver-purple drop earrings end in slender clear teardrops.",
+      "aliases": [],
+      "form": "动画紫红银饰衣装；深色半束长发、右侧银紫半面具、粉紫花羽头饰版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -182,6 +360,22 @@
       "short_status": "纯角色词加画风已测头像和13号运动装；运动装复测未保持完整额纹，当前默认辅助短档已用于六套普通换装并保留可辨红眼与额纹。",
       "head_status": "完整头部档已测试正面头像、三张原装视角及14号毛衣换装半身；可辨脸发、金绿冠饰与圆环耳饰，额纹和饰件小结构仍有差异，近景高冠顶部可能被裁。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "红蝶",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnhongdievex",
+      "short": "xnhongdievex, 3D Chinese animation frame. Long straight blue-black hair, vivid red irises and a small symmetrical red-and-white flame-like marking on the forehead.",
+      "head": "xnhongdievex, 3D Chinese animation frame. An elongated oval face with pronounced cheek contours and a small pointed chin, elongated vivid-red eyes with dark winged upper lashes, broad red eye shadow, strongly arched black eyebrows, a long straight narrow nose and compact deep crimson lips. Long glossy blue-black hair is parted centrally and falls loosely down the back, with two thin straight cheek-framing locks. A symmetrical white-and-red flame-like marking lies between the eyebrows and on the lower forehead. A tall openwork gold crown has curving flame-shaped side points, a central pale turquoise-green oval jewel, small white bead accents and fine beaded chains across the side hair. Large circular gold earrings edged in small green stones have fine gold tassels hanging beneath the rings.",
+      "aliases": [],
+      "form": "动画雨仙界红白衣装；黑蓝长发、红眼、红白火焰额纹与金绿冠饰，素材另含散发状态",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -197,6 +391,22 @@
       "short_status": "旧短档多次生成偏棕虹膜，已排除；当前中性短档包含已实际复测的灰眼、棕发环髻与红色额纹，用于六套普通换装，未强制要求原耳饰。",
       "head_status": "修正后的完整头部档03c已实际出图，灰色虹膜与主要头部身份特征可辨；额纹、金饰细纹与发髻顶端裁切仍有差异。原装4c至6c另用精简灰眼辅助词复测了三种角度。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "藤秀秀",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xntengxiuxiuvex",
+      "short": "xntengxiuxiuvex, 3D Chinese animation frame. Brown hair in a high looped bun with long loose lengths, cool gray eyes and a small flat red lotus-shaped forehead motif.",
+      "head": "xntengxiuxiuvex, 3D Chinese animation frame. A long slender oval face tapering to a narrow jaw and small softly pointed chin, almond-shaped eyes with cool medium-gray irises, naturally dense gently arched dark brown eyebrows with tapered tails, fine dark upper lashes, muted pink eye shadow, a straight slender nose and small compact rose-mauve lips with subdued sheen. Deep brown hair sweeps across the forehead from a side part and forms a tall looped bun, with long loose lengths behind and two soft cheek-framing locks. A delicate small gold lotus-and-scroll hair pin is fixed in front of the upper bun, with fine hanging bead chains at the side. Thin long gold earrings have small leaf-shaped elements. A small flat red lotus-shaped motif sits on the lower forehead, with fine ochre lines inside its petals.",
+      "aliases": [],
+      "form": "动画棕色高环髻、红色莲形额纹、金饰与乳白金边衣版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -212,6 +422,22 @@
       "short_status": "纯短档头像眼色偏棕，未达到冷灰眼版本要求。默认辅助短档明确深棕黑半束发、脸侧发束与冷灰眼，已测试头像及六套换装，保留小发饰和耳饰残留的限制。",
       "head_status": "完整头部档已实际测试头像、三张原装与13号毛衣半身，脸发与冷灰眼可辨；耳饰金属色、蓝滴数量大小、冠饰和细纹存在差异，不宣称逐件还原。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "西子凤",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnxizifengvex",
+      "short": "xnxizifengvex, 3D Chinese animation frame. Long dark brown-black half-up hair with a near-center part, softly swept cheek-framing locks and cool gray eyes.",
+      "head": "xnxizifengvex, 3D Chinese animation frame. A long softly tapered oval face with a small rounded-pointed chin, cool gray almond eyes with dark outer rings, long dark upper lashes, soft muted rose-brown eye shadow, fine gently arched dark brows, a straight slender nose with a small rounded tip and compact dusty rose lips with a defined upper bow. Long dark brown-black hair is parted near the center, sweeps softly along both temples and is pinned half up at the crown, with loose back lengths and thin curved cheek-framing strands. A small silver crown-like hair fitting with upward leaf-shaped points decorates the gathered upper hair, and slender dark-silver pins extend backward from the sides. Delicate gold-toned earrings with two small blue drops and long fine chain ends hang beside the jaw.",
+      "aliases": [],
+      "form": "动画灰蓝衣装与银色卷纹护肩；深棕黑半束长发、冷灰眼、银色发饰及蓝滴耳饰版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -227,6 +453,22 @@
       "short_status": "纯短档已出图但蓝眼偏灰紫；当前辅助短档已测试正面头像及六套普通换装，蓝眼、长发与双蓝坠额链可辨。换额链时须移除该段明确额链描述后另行复测。",
       "head_status": "完整头部档已实际测试正面、斜侧与侧向原装，保留蓝眼、蓝黑长发与V形双坠额链；小饰件及发冠几何会变化，部分近景裁到发冠上缘。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "赵欣梦",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnzhaoxinmengvex",
+      "short": "xnzhaoxinmengvex, 3D Chinese animation frame. Long blue-black hair, blue eyes and a thin V-shaped silver forehead chain ending in two small blue drops.",
+      "head": "xnzhaoxinmengvex, 3D Chinese animation frame. A long oval face with softly defined cheekbones and a small tapered chin, cool blue almond-shaped eyes, dark gently arched eyebrows, thick dark upper lashes, warm reddish-brown eye shadow, a straight long narrow nose and compact glossy coral-red lips. Long straight blue-black hair is parted near the center, swept up slightly at the crown and pinned half back with loose lengths and cheek-framing locks. A delicate silver branching crown and thin silver side pins decorate the pinned hair. A thin doubled silver chain forms a V across the forehead, ending in a small blue teardrop jewel with a still smaller blue drop below it.",
+      "aliases": [],
+      "form": "动画蓝黑长发、蓝眼、V形额链双蓝坠与紫色银纹长袍版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -242,6 +484,22 @@
       "short_status": "精简辅助短档16号已实际出图；绿眼可辨，额纹、脸眼比例与颊纹仍有差异。用户确认按当前效果验收发布。纯角色词加画风会偏棕眼，默认保留已实测辅助描述。",
       "head_status": "完整头部档14、15号原装及31至36号成年丝袜换装已实际出图。额纹、绿眼、长发与卷曲饰件可辨，但具体几何、脸眼比例和颊纹仍有差异；部分原饰件和青色花纹残留。用户确认按当前效果发布。",
       "source": "当前最终权重逐图测试及用户于2026-12-05明确确认按当前效果验收发布",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "青霜",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnqingshuangvex",
+      "short": "xnqingshuangvex, 3D Chinese animation frame. Smooth long chestnut-brown half-up hair, horizontally narrow turquoise-green eyes and a flat pale-turquoise forehead design with broad outward-spreading side lobes and a short central downward tip.",
+      "head": "xnqingshuangvex, 3D Chinese animation frame. A softly tapered oval face with slender cheek planes and a small pointed chin. Her turquoise-green eyes are horizontally long almond shapes with shallow vertical openings; the upper lids cover the tops of the irises. Fine gently curved brown eyebrows, dark upper lashes concentrated at the outer corners, subtle lower lashes, lavender-pink eye shadow, a slender straight nose with a small defined tip, and compact mauve-pink lips with subdued gloss. Smooth long chestnut-brown hair is partly pinned back close to the head, with two narrow swept face-framing locks and straight loose lengths behind. Small pale turquoise curved leaf-and-crescent ornaments sit beside the ears with short teardrop ends, linked by several fine silver bead-chain rows around the back of the head. A flat pale-turquoise forehead design has broad outward-spreading side lobes and a short narrow central downward point, lying low across the forehead rather than forming separate tall leaves. Soft cyan light is diffuse around the outer eye corners and upper temples, with pale natural skin over the lower cheeks.",
+      "aliases": [],
+      "form": "动画棕色半束长发、绿眼、平展青色额纹与薄荷白衣版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -257,6 +515,22 @@
       "short_status": "纯短档未通过，漏面纱且可能印角色字串。默认短档省去xnyunmengvex，保留身份与面纱描述，已测试头像及六套自然比例换装，原冠项饰仍可能残留。",
       "head_status": "完整头部档同样省去xnyunmengvex，已实际测试头像和13b毛衣换装，原装三视角另用含字串完整档测试且未见原角标。蓝眼、发型、面纱可辨；只确认面纱覆盖状态，不确认透过面纱的下半脸细节。",
       "source": "本批单角色云训练2000步最终权重与固定配置逐图推理验收",
+      "default": false
+    },
+    {
+      "work": "仙逆",
+      "name": "韵萌",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xnyunmengvex",
+      "short": "3D Chinese animation frame. Long dark brown half-up hair, bright blue eyes, a small gold three-petal forehead motif and a translucent turquoise face veil covering the nose and mouth.",
+      "head": "3D Chinese animation frame. The visible upper face has a smooth oval outline, bright blue almond-shaped eyes, fine brown brows, long brown upper lashes and soft warm-brown eye shadow. Dark brown hair with warm reddish highlights is swept from a near-center part into a high rounded half-up arrangement, with long straight back lengths, small loose temple strands and a fine braid descending beside the chest. A small gold motif made of three upward-curving petals sits at the center of the forehead. Gold curved hairpins, pale turquoise side ornaments and long fine gold chains decorate the gathered hair. A translucent turquoise veil with fine close vertical dark stripes and a thin gold upper border covers the nose, mouth and chin; the underlying lower-face details are not exposed.",
+      "aliases": [],
+      "form": "动画青金衣装；蓝眼、红棕高半束长发、金色额纹与青色竖纹半透明面纱版本",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -273,6 +547,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "乐上师",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "feluazu",
+      "short": "feluazu, 3D donghua still.",
+      "head": "feluazu, 3D donghua still. A tapered oval face, almond-shaped warm brown eyes, dark gently arched brows and a softly defined mouth. Long dark hair under a turquoise draped headpiece with a pale silver-gold ornament and round green stones centered at her brow. Small dark pale-metal drop earrings.",
+      "aliases": [],
+      "form": "慕兰圣女成年动画版，30 张同版原片及 2 张以扇屏殿内原片为参考的全身换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -289,6 +579,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "元瑶",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "teryaxy",
+      "short": "teryaxy, 3D donghua still.",
+      "head": "teryaxy, 3D donghua still. Long straight black hair with a plum sheen, swept up above the forehead, with small rectangular gold clips beside the temples. Violet almond-shaped eyes, fine arched dark brows, a narrow softly tapered jaw, and muted rose lips.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -305,6 +610,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "公孙杏",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "nyriceli",
+      "short": "nyriceli, 3D donghua still.",
+      "head": "nyriceli, 3D donghua still. A youthful soft oval face with large amber-brown eyes, delicate dark brows, a small nose and a small mouth. Short separated wispy dark bangs and dark hair gathered into two braids.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -321,6 +641,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "冯钰",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "velnery",
+      "short": "velnery, 3D donghua still.",
+      "head": "velnery, 3D donghua still. A mature oval face with narrow dark almond-shaped eyes, slender gently arched brows, a straight defined nose and natural thin rose lips. Dark brown hair parted and swept smoothly into a low braided bun, with loose strands near the temples.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -337,6 +672,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "凌玉灵",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "merobryn",
+      "short": "merobryn, 3D donghua still.",
+      "head": "merobryn, 3D donghua still. An androgynous oval face, dark almond-shaped eyes and straight dark brows. Center-parted dark brown-black hair, with short face-framing locks and the remaining hair tied behind the head.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -353,6 +703,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "凤冰",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "silukivo",
+      "short": "silukivo, 3D donghua still.",
+      "head": "silukivo, 3D donghua still. An oval face with dark almond-shaped eyes, gently lifted dark brows and defined red-rose lips. Black hair swept into a high ornate updo with pale silver ornaments and long delicate earrings.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -369,6 +734,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "卓如婷",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "berokera",
+      "short": "berokera, 3D donghua still.",
+      "head": "berokera, 3D donghua still. A slender pale oval face with narrow dark almond-shaped eyes, thin arched brows and a small rose mouth. Long smooth black hair with a side part, a branching gold hairpiece, and a small green pendant centered above the forehead.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -385,6 +765,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "南宫婉",
+      "base": "Krea 2",
+      "version": "v005",
+      "trigger": "wanquiri",
+      "short": "wanquiri, 3D donghua still.",
+      "head": "wanquiri, 3D donghua still. A tapered oval face, dark brown almond-shaped eyes with neat outer lashes, gently arched dark eyebrows, a straight narrow nose and softly contoured warm rose lips. Long center-parted black hair in a high half-up bun with thin gold pieces, fine hanging bead chains and a tiny branching vermilion mark at the center of her forehead.",
+      "aliases": [],
+      "form": "仅收第 196、197 集落云宗新版造型，29 张同版原画面和 2 张以第 196 集站姿与光线为基准的换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -401,6 +797,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "南宫阙",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "pyraaxy",
+      "short": "pyraaxy, 3D donghua still.",
+      "head": "pyraaxy, 3D donghua still. Softly angled dark almond eyes and naturally arched dark eyebrows on a tapering face with a straight nose. A small vertical white motif of stacked crescents and a central point on her forehead. Dark swept-up hair in a high knot with a dark pin and small pale drop earrings.",
+      "aliases": [],
+      "form": "掩月宗同期蓝紫道袍造型，28 张可溯源原画面及 2 张圆窗木厅同版参考换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -417,6 +829,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "周媛",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "xoriveor",
+      "short": "xoriveor, 3D donghua still.",
+      "head": "xoriveor, 3D donghua still. Long center-parted black hair beneath an ornate gold crown with a violet central jewel. Small red strokes at the center of the forehead, slender arched brows, dark almond eyes and muted rose lips.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -433,6 +860,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "墨夫人",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "javizevo",
+      "short": "javizevo, 3D donghua still.",
+      "head": "javizevo, 3D donghua still. A mature oval face with dark narrow eyes, softly arched brows and natural rose lips. Dark hair swept diagonally back into a low bun, with small gold hair ornaments.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -449,6 +891,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "墨彩环",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "yelimero",
+      "short": "yelimero, 3D donghua still.",
+      "head": "yelimero, 3D donghua still. A softly rounded oval face with dark almond-shaped eyes, gentle dark brows and a small rose mouth. Long center-parted black hair gathered half-up, with smooth side locks framing the face.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -465,6 +922,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "多宝女",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "ferocern",
+      "short": "ferocern, 3D donghua still.",
+      "head": "ferocern, 3D donghua still. An angular pale face with pronounced straight dark brows, narrow dark eyes and deep red lips. Black hair pulled tightly into a high updo under a blue ornamental headpiece with projecting blue hairpins.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -481,6 +953,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "妍丽",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "levopavi",
+      "short": "levopavi, 3D donghua still.",
+      "head": "levopavi, 3D donghua still. A softly rounded face with dark almond eyes and a small pink mouth. Straight blunt dark bangs with a small separation at the center, dark braided hair and a narrow gold band across the forehead.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -497,6 +984,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "宋玉",
+      "base": "Krea 2",
+      "version": "v009",
+      "trigger": "syrvex",
+      "short": "syrvex, 3D donghua still.",
+      "head": "syrvex, 3D donghua still. A slim oval face with softly defined cheeks, long almond eyes, curved dark eyebrows, a small straight nose and rose-toned lips. Long dark center-parted hair, sculpted ivory wing-shaped ornaments at both sides below the temples, and a matching small ivory ornament on top.",
+      "aliases": [],
+      "form": "落云宗白凤峰浅青衣造型，25 张同版原画面加两张结构不同的换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -513,6 +1016,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "小昙",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "nevityra",
+      "short": "nevityra, 3D donghua still.",
+      "head": "nevityra, 3D donghua still. A youthful oval face, dark almond eyes, soft brows and muted pink lips. Long dark hair gathered half-up with a thin beaded forehead chain and a small hanging gold diamond-shaped forehead pendant.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -529,6 +1047,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "尸魈",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "levorave",
+      "short": "levorave, 3D donghua still.",
+      "head": "levorave, 3D donghua still. A pale cool-toned face with bright cyan-blue eyes, thin dark brows and muted red lips. Long center-parted silver-gray hair and one small red diamond-shaped mark at the center of the forehead.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -545,6 +1078,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "慕沛灵",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "muverin",
+      "short": "muverin, 3D donghua still.",
+      "head": "muverin, 3D donghua still. A softly tapered face with a small chin, blue-grey almond eyes, dark gently angled brows, a small straight nose and softly defined rose lips. Side-parted black hair gathered up above long dark hair, fine curved locks at both sides of the face, a small gold-toned hair ornament and pale dangling earrings.",
+      "aliases": [],
+      "form": "落云宗同期青绿色短衣及红色叠层裙两套原装，35 张同版原画面。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -561,6 +1110,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "文思月",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "ovelcyra",
+      "short": "ovelcyra, 3D donghua still.",
+      "head": "ovelcyra, 3D donghua still. A softly tapered oval face with dark almond eyes, gentle dark brows and a fine straight nose with soft rose lips. A dark brown swept-up hairstyle with fine forehead fringe and side strands, and a curling gold forehead mount with a small hanging purple jewel.",
+      "aliases": [],
+      "form": "外海风云成年动画版，25 张同版原片及 2 张以双侧冷暖光殿内原片为参照的全身换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -577,6 +1142,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "李缨宁",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "beroavo",
+      "short": "beroavo, 3D donghua still.",
+      "head": "beroavo, 3D donghua still. Straight dark bangs, a small high tied section and two slender braids beside the face. A pale narrow oval face with dark almond eyes, fine straight brows and muted rose lips.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -593,6 +1173,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "柳玉",
+      "base": "Krea 2",
+      "version": "v007",
+      "trigger": "mevriona",
+      "short": "mevriona, 3D donghua still.",
+      "head": "mevriona, 3D donghua still. A tapered oval face with dark almond eyes, gracefully curved dark eyebrows, a fine nose and muted rose lips. Long center-parted dark hair with fine gold strands and the amber beaded forehead chain ending in a small vivid turquoise drop.",
+      "aliases": [],
+      "form": "御灵宗动画同期造型，27 张同版原画面及 2 张参考全身换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -609,6 +1205,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "梅凝",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "ningvori",
+      "short": "ningvori, 3D donghua still.",
+      "head": "ningvori, 3D donghua still. A softly tapered oval face, muted grey-lilac almond eyes with long upper lashes, curved dark brows, a small straight nose and muted rose lips. Center-parted dark chestnut hair with rounded side rolls and a long narrow front lock, bronze leaf-shaped hair ornaments and fine gold earrings ending in pale beads.",
+      "aliases": [],
+      "form": "第 199 集奶油浅绿衣与同角色较早两种衣装，27 张原画面独立训练。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -625,6 +1237,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "温夫人",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "cernovra",
+      "short": "cernovra, 3D donghua still.",
+      "head": "cernovra, 3D donghua still. A mature softly angular oval face, defined dark brows, narrow almond-shaped dark eyes, a straight nose and muted rose lips. Dark swept-up hair with long loose strands, a pale gold V-shaped circlet and a central green diamond-shaped stone, with small matching earrings.",
+      "aliases": [],
+      "form": "虚天殿成年版黑金高领衣及绿石额饰，23 张同版原画面和 2 张参考石盘外景的全身换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -641,6 +1269,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "燕如嫣",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "lyrielvo",
+      "short": "lyrielvo, 3D donghua still.",
+      "head": "lyrielvo, 3D donghua still. A soft pale oval face with dark almond eyes and gently arched dark brows. Black hair gathered high behind the head, loose wispy forehead strands and slender hanging earrings.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -657,6 +1300,40 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "玉儿",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "melikora",
+      "short": "melikora, 3D donghua still.",
+      "head": "melikora, 3D donghua still. Black hair gathered in a tall structured updo. A small red flame-shaped forehead ornament centered above the brows, narrow dark eyes, sharply defined brows and red lips.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "白凝",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "baiyovren",
+      "short": "baiyovren, 3D donghua still. An adult woman.",
+      "head": "baiyovren, 3D donghua still. An adult woman. A softly tapered oval face with dark almond eyes, dark gently angled brows, a narrow straight nose and softly shaped rose lips. A small red dot at the center of her forehead. A dark swept-up coiffure with angular silver ornaments, dangling silver diamond earrings, and one long dark lock over her left shoulder.",
+      "aliases": [
+        "白凝初登场",
+        "白凝动画版"
+      ],
+      "form": "第 202–203 集动画初登场成年女性造型。角色源为 v002 训练的 1500 步检查点，另融合四项风格。",
+      "source": "单角色首发，沿用本地示例图",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。首发沿用本地已有的原装及换装示例。",
+      "short_status": "本条沿用 v002 已实测的成年女性短档；v004 现有记录采用完整头部档配场景。",
+      "head_status": "完整档用于 v004 原装及两套换装实测，额心红点、银饰与脸型可辨。",
       "default": true
     },
     {
@@ -673,6 +1350,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "石蝶",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "savoyavo",
+      "short": "savoyavo, 3D donghua still.",
+      "head": "savoyavo, 3D donghua still. A pale rounded oval face, large dark eyes, fine dark brows and a small rose mouth. Dark hair beneath a broad flat gold ceremonial hat with red fabric panels hanging behind it.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -689,6 +1381,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "紫灵",
+      "base": "Krea 2",
+      "version": "v008",
+      "trigger": "zelyvor",
+      "short": "zelyvor, 3D donghua still.",
+      "head": "zelyvor, 3D donghua still. An unveiled soft oval face, violet almond-shaped eyes, gently arched dark brows and muted rose lips. Long center-parted black hair gathered half-up, loose face-framing strands and small gold-and-blue hair ornaments.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -705,6 +1412,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "红拂",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "wyraqavi",
+      "short": "wyraqavi, 3D donghua still.",
+      "head": "wyraqavi, 3D donghua still. A mature soft oval face with dark almond eyes, straight gently arched brows and natural rose lips. Black hair smoothly swept into a large high bun with a pale ivory hair ornament.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -721,6 +1443,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "红粉",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "nelizori",
+      "short": "nelizori, 3D donghua still.",
+      "head": "nelizori, 3D donghua still. A softly pointed oval face, dark almond eyes with vivid red eye makeup extending at both outer edges, delicate dark brows, dark red lips and small dark marks low on the cheeks. A tall swept dark updo with curved antique-gold pins, red ornaments and distinctive red tassels.",
+      "aliases": [],
+      "form": "魔道争锋同期动画造型，27 张可溯源原画面与 2 张以红谷原片为参照的全身换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -737,6 +1475,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "绿袍",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "zeviduno",
+      "short": "zeviduno, 3D donghua still.",
+      "head": "zeviduno, 3D donghua still. A pale oval face with straight dark brows, dark almond eyes and muted red lips. Black hair swept back into a high tied style with loose dark strands framing the temples.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -753,6 +1506,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "胡萍姑",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "azuzeli",
+      "short": "azuzeli, 3D donghua still.",
+      "head": "azuzeli, 3D donghua still. A mature round face with natural facial folds, small dark eyes, gently arched brows and subdued natural lips. Dark hair pulled smoothly away from the forehead into a compact bun.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -769,6 +1537,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "范静梅",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "relitevo",
+      "short": "relitevo, 3D donghua still.",
+      "head": "relitevo, 3D donghua still. A slender pale oval face with narrow almond eyes, strong curved brows and muted red lips. Dark brown hair swept into a high formal updo with a few long curved temple locks.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -785,6 +1568,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "菡云芝",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "siluavo",
+      "short": "siluavo, 3D donghua still.",
+      "head": "siluavo, 3D donghua still. A pale soft oval face, brown almond eyes, fine curved brows and a small coral-rose mouth. Long dark brown hair with a center part, and a small blue teardrop forehead jewel suspended from a fine chain.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -801,6 +1599,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "萧翠儿",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "yelifelu",
+      "short": "yelifelu, 3D donghua still.",
+      "head": "yelifelu, 3D donghua still. A youthful soft round-oval face with dark eyes and natural pink lips. Straight blunt black bangs and dark hair gathered into two rounded side buns with brown ribbons.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -817,6 +1630,50 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "董萱儿",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "valoduno",
+      "short": "valoduno, 3D donghua still.",
+      "head": "valoduno, 3D donghua still. Long straight center-parted black hair framing a soft oval face. Dark almond eyes, curved brows, warm red lips and a small red jewel hanging from a gold ornament at the center of the forehead.",
+      "aliases": [
+        "旧建模董萱儿",
+        "旧建模董宣儿"
+      ],
+      "form": "燕家堡浅色道袍与同建模黄绿衣的旧版建模，融合自 v001。",
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "董萱儿",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "valoduno",
+      "aliases": [
+        "董宣儿",
+        "Dong Xuan'er",
+        "新版董萱儿",
+        "新版董宣儿",
+        "新版建模董萱儿",
+        "新版建模董宣儿",
+        "董萱儿新版建模",
+        "董宣儿新版建模"
+      ],
+      "short": "valoduno, 3D donghua still.",
+      "head": "valoduno, 3D donghua still. An adult woman with a softly tapered oval face, a small chin, elongated dark almond-shaped eyes with muted rose-plum eye makeup, gently arched dark brows, a slender straight nose and defined rose lips. Her forehead is clear. Long straight black hair is center-parted, with long locks beside the cheeks and a swept half-up bun with curved antique-gold fittings high on the bun. She wears small muted rose earrings.",
+      "form": "第 201、202 集合欢宗红衣返场的新版建模，以 Krea 2 RAW v002 的 1200 步权重为源融合四项风格。",
+      "source": "新版建模 v004 的 7 对融合前后出图、10 张原装与换装壁纸，以及第 202 集原片参照。",
+      "advisory": "融合权重单挂 1.0 已做对照；部分现代壁纸样张用 0.82–0.84。新版金饰在高髻上，额心干净。换装可仅保留脸和发型，衣裤裙与鞋另写。",
+      "short_status": "按 v004 固定种子实测正面、红衣原装全身、风衣长裤和夹克百褶裙。",
+      "head_status": "依据原片及 v004 壁纸用过的头部特征整理；该精简文本未单独出图。",
       "default": true
     },
     {
@@ -833,6 +1690,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "辛如音",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "avowyra",
+      "short": "avowyra, 3D donghua still.",
+      "head": "avowyra, 3D donghua still. A soft oval face with brown almond eyes, gentle dark brows and natural rose lips. Center-parted black hair gathered half-up behind the crown with a slim hairpin, with long curved locks beside the cheeks.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -849,6 +1721,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "邰夫人",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "savogyra",
+      "short": "savogyra, 3D donghua still.",
+      "head": "savogyra, 3D donghua still. An elderly face with deep wrinkles, hollowed cheeks, heavy brow folds and small deep-set brown eyes. Short gray-black hair combed back from the forehead, with large spiral metal hoop earrings.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -865,6 +1752,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "钟卫娘",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "xorimero",
+      "short": "xorimero, 3D donghua still.",
+      "head": "xorimero, 3D donghua still. A pale oval face, narrow dark eyes, fine curved brows and muted rose lips. Black hair gathered into two high side buns with long hairpins, with smooth side-parted forehead locks.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -881,6 +1783,43 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "银月",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "yuelari",
+      "short": "yuelari, 3D donghua still.",
+      "head": "yuelari, 3D donghua still. Short silver-white hair with long pointed fox ears and pink inner ears. A pale slender face with blue eyes, fine pale brows and soft rose lips.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "银月早期",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "silyorven",
+      "short": "silyorven, 3D donghua still. An adult fox-eared woman with mature facial proportions.",
+      "head": "silyorven, 3D donghua still. An adult fox-eared woman with a softly contoured oval face, natural adult facial proportions and a gently defined jawline. She has pale blue almond eyes, fine pale arched brows, a small straight nose and soft peach-rose lips. A light side-swept silver fringe blends into long half-braided silver-white hair. Two upright white fox ears have pale pink inner fur and small silver ornaments.",
+      "aliases": [
+        "旧建模银月",
+        "银月旧建模",
+        "旧版银月",
+        "银月旧版",
+        "旧建模银月早期"
+      ],
+      "form": "第 151 集起的旧建模成年女性人形银白狐耳造型，以 v002 训练的 1500 步检查点融合四项风格。",
+      "source": "单角色首发，沿用本地示例图",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。首发沿用本地已有的原装及换装示例。",
+      "short_status": "本轮在短档明确成年女性骨相，更新后的文字未单独出图。",
+      "head_status": "依据原片与 v004 头脸、双耳实测整理；更新后的成人头部档未单独出图。",
       "default": true
     },
     {
@@ -897,6 +1836,22 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "陆夫人",
+      "base": "Krea 2",
+      "version": "v005",
+      "trigger": "velquari",
+      "short": "velquari, 3D donghua still.",
+      "head": "velquari, 3D donghua still. A softly angular oval face with deep red-brown almond eyes, heavy dark outer lashes and defined arched eyebrows. Very dark hair swept to both sides beneath a broad antique bronze crown with radiating spikes, a small red center jewel on a fine gold forehead chain, round gold earrings with red drops and a dark translucent lower-face veil covering her nose and mouth.",
+      "aliases": [],
+      "form": "第 201 集阴罗宗黑纱、尖饰高冠及暗金叠甲造型。26 张原片和 2 张全身换装辅助图。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -913,6 +1868,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "陈巧倩",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "dalomyra",
+      "short": "dalomyra, 3D donghua still.",
+      "head": "dalomyra, 3D donghua still. A soft oval face with dark almond eyes, gentle dark brows and natural rose lips. Long black hair gathered half-up behind the head with a small plain hair ornament and smooth temple strands.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -929,6 +1899,36 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "韩小妹",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "leriirel",
+      "short": "leriirel, 3D donghua still.",
+      "head": "leriirel, 3D donghua still. A soft oval face with dark almond eyes, gently curved brows and natural rose lips. Dark brown-black hair gathered and braided behind the head with small floral hair ornaments.",
+      "aliases": [],
+      "source": "融合版原装及全身换装对照",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。原装及一套全身换装已对照。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "剑星",
+      "name": "伊芙",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "evelunara",
+      "short": "evelunara, cinematic 3D sci-fi game render",
+      "head": "evelunara, cinematic 3D sci-fi game render. A soft oval face narrowing into a small chin, dark almond-shaped eyes with a defined upper lash line, gently arched dark brows, a slender straight nose and natural rose lips. Glossy near-black hair in a very long high ponytail, blunt bangs skimming the brows, fine strands beside the ears and a dark mechanical clasp with blue accents.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -943,11 +1943,29 @@
       "aliases": [
         "Onoda Yura"
       ],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "夫妻成长日记",
+      "name": "小野田优良",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "yurakiveli",
+      "short": "yurakiveli, a color manga illustration from Futari Ecchi",
+      "head": "yurakiveli, a color manga illustration from Futari Ecchi, a softly contoured oval face tapering to a small chin, large round violet eyes with prominent upper lashes and fine lower lashes, slender arched dark eyebrows, a small nose and compact lips, glossy near-black brown hair with broad curled locks fanning across her forehead and long straight-wavy hair down her back",
+      "aliases": [
+        "Onoda Yura"
+      ],
+      "form": "克·亚树近年彩色插画与单行本封面版",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "寄宿日记",
@@ -966,6 +1984,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "寄宿日记",
+      "name": "JiAh_Jia",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "bdjiavex",
+      "short": "bdjiavex, Korean webtoon illustration.",
+      "head": "bdjiavex, Korean webtoon illustration. a softly tapered oval face with a slender pointed chin, large clear blue eyes with almond-shaped upper lids and rounded lower lids, long outer upper lashes, slender softly arched golden-brown eyebrows, a small straight nose and softly curved warm-pink lips, golden-orange hair in a long high ponytail, offset side-swept bangs and slender cheek-framing strands.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -985,6 +2018,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "寄宿日记",
+      "name": "张培琳_MinJi",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "bdminjivex",
+      "short": "bdminjivex, Korean webtoon illustration.",
+      "head": "bdminjivex, Korean webtoon illustration. a rounded oval face with softly full cheeks and a short tapered chin, large round turquoise eyes with thick curved upper lashes, fine pale-blonde eyebrows, a small softly rounded nose and a small pale-pink mouth, peach-blonde chin-length bob with softly curved ends and pink-tinted lower strands, layered side-swept bangs with a gentle off-center part.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1004,6 +2052,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "寄宿日记",
+      "name": "张宛恩_SeoHyeon",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "bdseohyunvex",
+      "short": "bdseohyunvex, Korean webtoon illustration.",
+      "head": "bdseohyunvex, Korean webtoon illustration. a narrow oval face tapering to a small pointed chin, large sharply defined cyan-blue almond-shaped eyes with raised outer corners and thick upper lashes, straight dark-violet eyebrows, a slender straight nose and small softly curved pink lips, long straight deep-violet hair with a glossy purple sheen, a broken straight fringe across the forehead and long cheek-framing side sections.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1023,6 +2086,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "寄宿日记",
+      "name": "李珊珊_SunBin",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "bdsunbinvex",
+      "short": "bdsunbinvex, Korean webtoon illustration.",
+      "head": "bdsunbinvex, Korean webtoon illustration. a slim oval face with a compact midface and pointed chin, warm reddish-brown almond-shaped eyes with relaxed upper lids and dark outer lashes, fine straight brown eyebrows, a small straight nose and peach-pink lips with a slightly fuller lower lip, short ash-blonde hair in a neatly tapered bob with a short nape and an asymmetrical side-swept fringe.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1039,6 +2117,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "寄宿日记",
+      "name": "红发女教授",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "bdhyejungvex",
+      "short": "bdhyejungvex, Korean webtoon illustration.",
+      "head": "bdhyejungvex, Korean webtoon illustration. a mature oval face with a narrow jaw and pointed chin, narrow blue almond-shaped eyes with heavy upper lashes and slightly lowered upper lids, sharply defined slender red eyebrows, a small beauty mark just below the outer corner of her left eye (on the viewer's right in a frontal view), a slender straight nose and small rose-pink lips, long red hair parted near the center, two short forehead wisps, chin-length front strands and a long low ponytail tied at the nape.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1055,6 +2148,36 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "寄宿日记",
+      "name": "赵美静",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "bdmikyungvex",
+      "short": "bdmikyungvex, Korean webtoon illustration.",
+      "head": "bdmikyungvex, Korean webtoon illustration. a softly rounded mature oval face, gently full cheeks and a small tapered chin, warm brown almond-shaped eyes with long curved upper lashes, softly arched dark-brown eyebrows, a small rounded nose tip and small rose-pink lips with a fuller lower lip, long chestnut-brown hair parted slightly off center, short curved forehead wisps, S-curved cheek-framing strands and a thick side braid draped over her left shoulder.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "何宥拉",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "heoyurafqn",
+      "short": "heoyurafqn, Korean webtoon illustration",
+      "head": "heoyurafqn, Korean webtoon illustration, a mature adult woman with an oval face that tapers toward the chin, narrow violet almond eyes with defined outer lashes, softly angled dark brows, a neat straight nose, full rose lips, and long dark plum-black hair in loose S waves with a near-center part",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1074,6 +2197,21 @@
       "short_status": "近景呈现近中分及深色波浪长发，发色与虹膜偏棕。",
       "head_status": "梅紫黑 S 卷、近中分和紫色眼可辨。侧脸同样保留长卷与发色。",
       "source": "本机单角色最终权重和定种子图像验收",
+      "default": false
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "徐娜莉",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "seonarifqn",
+      "short": "seonarifqn, Korean webtoon illustration",
+      "head": "seonarifqn, Korean webtoon illustration, an adult woman with a tapered oval face, a small pointed chin, narrow pink-violet almond eyes with dark outer lashes, dark brows, a small nose, and long smooth blue-black hair with straight wispy bangs and longer cheek strands",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1093,6 +2231,21 @@
       "short_status": "长发和刘海可辨，暗棕色与松散波动偏离蓝黑长直发。",
       "head_status": "蓝黑长发、轻薄刘海、粉紫眼更接近参考。原造型另指定高马尾后正常呈现。",
       "source": "本机单角色最终权重和定种子图像验收",
+      "default": false
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "徐家姐妹的母亲",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "seomotherfqn",
+      "short": "seomotherfqn, Korean webtoon illustration",
+      "head": "seomotherfqn, Korean webtoon illustration, a mature woman with a long softly tapered oval face, calm almond-shaped amber-brown eyes, neat tapered brows, a slender nose, muted rose lips, and long chestnut hair with a deep side part and a broad sweep over one eye",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1112,6 +2265,21 @@
       "short_status": "棕色长发、深侧分和轻微遮眼可辨，近景脸部轮廓较柔和。",
       "head_status": "在同种子下维持深侧分、掠过单眼的发束与棕色眼，侧脸样本可看清轮廓。",
       "source": "本机单角色最终权重和定种子图像验收",
+      "default": false
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "徐荷莉",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "seoharifqn",
+      "short": "seoharifqn, Korean webtoon illustration",
+      "head": "seoharifqn, Korean webtoon illustration, a gentle adult woman with a softly tapered oval face, warm reddish-brown almond eyes, softly arched brown brows, a small softly defined nose, a delicate rosy mouth, and a chestnut-brown shoulder-grazing bob with layered wispy bangs",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1131,6 +2299,21 @@
       "short_status": "仅角色词和画风的近景已呈现栗棕及肩波波头、薄刘海和暖棕眼。",
       "head_status": "完整档保留栗棕发色和及肩短发，侧脸样本仍维持波波头的轮廓。",
       "source": "本机单角色最终权重和定种子图像验收",
+      "default": false
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "郁涵",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "geumbadafqn",
+      "short": "geumbadafqn, Korean webtoon illustration",
+      "head": "geumbadafqn, Korean webtoon illustration, an adult woman with a soft oval face and a gently tapered chin, bright violet-pink eyes, slender light brown brows, a small nose, soft peach-rose lips, and long golden-blonde hair with a center part and loose side strands",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1150,6 +2333,21 @@
       "short_status": "短档近景呈现中分长发，发色偏深棕，瞳色偏暖棕，原作金发和紫粉瞳辨识度低。",
       "head_status": "完整档在同种子下恢复金色中分长发和紫粉眼，侧脸样本呈四分之三视角。",
       "source": "本机单角色最终权重和定种子图像验收",
+      "default": false
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "铭宇",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "baeminwoofqn",
+      "short": "baeminwoofqn, Korean webtoon illustration",
+      "head": "baeminwoofqn, Korean webtoon illustration, a young adult man with a straight angular jaw, medium brown narrow-set almond eyes, dark straight brows, a straight bridge, a relaxed narrow mouth, and straight dark brown hair with a low side-swept fringe and a rounded crown",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1169,6 +2367,21 @@
       "short_status": "同种子近景中棕色短发和碎刘海可辨，眼神偏柔，下颌线比参考柔和。",
       "head_status": "侧掠短发、较窄棕眼与棱角下颌更接近参考，侧脸有独立结果。",
       "source": "本机单角色最终权重和定种子图像验收",
+      "default": false
+    },
+    {
+      "work": "富家女姐姐",
+      "name": "铭宇的母亲",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "baemotherfqn",
+      "short": "baemotherfqn, Korean webtoon illustration",
+      "head": "baemotherfqn, Korean webtoon illustration, a mature woman with a gently elongated oval face, defined cheeks, long lifted almond eyes in reddish brown, softly arched dark brown brows, a straight narrow nose, rosy lips, and long chocolate-chestnut hair in loose waves with a near-center part",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1188,7 +2401,7 @@
       "short_status": "短档近景的巧克力栗棕长波浪、近中分和暖棕眼可辨，固定种子样张带出了原漫画式对话气泡。",
       "head_status": "同种子的完整档保留近中分长波浪、狭长上挑棕眼和偏长椭圆脸，画面没有对白气泡。侧脸样本为四分之三视角。",
       "source": "本机单角色最终权重和定种子图像验收",
-      "default": true
+      "default": false
     },
     {
       "work": "对魔忍浅葱3",
@@ -1202,11 +2415,29 @@
       "aliases": [
         "Igawa Asagi"
       ],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "对魔忍浅葱3",
+      "name": "井河浅葱",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "asagiigawa3qrc",
+      "short": "asagiigawa3qrc, an animation frame from the Taimanin Asagi 3 OVA",
+      "head": "asagiigawa3qrc, an animation frame from the Taimanin Asagi 3 OVA, an adult woman with a softly tapered angular face, sharp almond-shaped green eyes, slender dark eyebrows, a narrow straight nose, long straight dark navy-blue hair with a short jagged fringe framing the eyes and two thin loose locks curving outward from the temples",
+      "aliases": [
+        "Igawa Asagi"
+      ],
+      "form": "ZIZ《对魔忍浅葱3》OVA 版",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "恋爱任务",
@@ -1222,7 +2453,7 @@
         "Love Quest",
         "러브 퀘스트"
       ],
-      "default": true,
+      "default": false,
       "form": "QRQ 正篇成年职场版，低髻及长披发两种原作造型",
       "short": "do_yeeun_lovequest, Korean webtoon illustration.",
       "head": "do_yeeun_lovequest, Korean webtoon illustration. An adult woman with a softly tapered oval face, a slim jaw and small pointed chin, deep gray-green almond-shaped eyes with defined upper lash lines, slender dark arched eyebrows, a narrow nose and softly defined pink lips. Her blue-black hair has a slightly off-center part with a long curved front lock crossing her right eye and a finer loose strand along the opposite cheek.",
@@ -1230,6 +2461,44 @@
       "head_status": "同种子中性头像实测蓝黑发和低髻更清楚，九张原装与换装均逐张核对。指定低髻或完全披发时，建议在场景中另写造型。",
       "advisory": "低髻可追加 a dark coiled low bun with loose cheek-framing strands。披发可追加 long loose blue-black hair with softly curved ends。眼镜和耳饰按具体造型另加。",
       "source": "黑曜已验收角色 LoRA v001"
+    },
+    {
+      "work": "恋爱任务",
+      "name": "都艺恩",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "do_yeeun_lovequest",
+      "short": "do_yeeun_lovequest, Korean webtoon illustration.",
+      "head": "do_yeeun_lovequest, Korean webtoon illustration. An adult woman with a softly tapered oval face, a slim jaw and small pointed chin, deep gray-green almond-shaped eyes with defined upper lash lines, slender dark arched eyebrows, a narrow nose and softly defined pink lips. Her blue-black hair has a slightly off-center part with a long curved front lock crossing her right eye and a finer loose strand along the opposite cheek.",
+      "aliases": [
+        "都藝恩",
+        "도예은",
+        "Do Ye-eun",
+        "Do Yeeun",
+        "Love Quest",
+        "러브 퀘스트"
+      ],
+      "form": "QRQ 正篇成年职场版，低髻及长披发两种原作造型",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "拳皇XV",
+      "name": "不知火舞",
+      "base": "Krea 2",
+      "version": "v003",
+      "trigger": "maikavira",
+      "short": "maikavira, stylized 3D fighting game render",
+      "head": "maikavira, stylized 3D fighting game render, a softly tapered face with a narrow jaw and a defined small chin, warm brown almond eyes with a dark upper lash line, lightly angled brown brows, a short slim nose, softly defined lips, dark chestnut hair in a high long ponytail bound by a broad ivory hair fastener, and separated long front locks curving past the cheeks",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "斗破苍穹",
@@ -1245,6 +2514,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "丹晨",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpdanchenvex",
+      "short": "dpdanchenvex, Chinese fantasy 3D animation frame.",
+      "head": "dpdanchenvex, a female character. Chinese fantasy 3D animation frame. A softly tapered oval face with a delicate rounded chin, narrow dark gray almond eyes, fine straight dark brows, a small straight nose and small pink-red lips. Straight black hair has thin separated eyebrow-length bangs and long cheek-framing locks. The rest is gathered into two low round side buns, held by narrow curved gold pins and thin dangling gold strips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1261,6 +2545,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "云韵",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpyunyunvex",
+      "short": "dpyunyunvex, Chinese fantasy 3D animation frame.",
+      "head": "dpyunyunvex, Chinese fantasy 3D animation frame. Long dark-plum hair gathered half-up with a central part, delicate forehead chains and long silver-and-pink earrings. Blue almond-shaped eyes, gently arched dark brows and deep rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1277,6 +2576,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "凤清儿",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpfengqingvex",
+      "short": "dpfengqingvex, Chinese fantasy 3D animation frame.",
+      "head": "dpfengqingvex, Chinese fantasy 3D animation frame. Long dark blue-black hair gathered high under an ornate crown, with a central colored forehead lock. Cool blue-violet almond eyes, dark brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1293,6 +2607,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "叶欣蓝",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpxinlanvex",
+      "short": "dpxinlanvex, Chinese fantasy 3D animation frame.",
+      "head": "dpxinlanvex, Chinese fantasy 3D animation frame. A softly tapered oval face, large gray-blue eyes behind thin round dark-metal glasses, fine gently arched dark brows, a small straight nose and small rose lips. Long blue-black hair is half tied back with a fine gold pin, with layered side-swept bangs and slim cheek-framing locks.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1309,6 +2638,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "唐火儿",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dptanghuovex",
+      "short": "dptanghuovex, Chinese fantasy 3D animation frame.",
+      "head": "dptanghuovex, Chinese fantasy 3D animation frame. A pale tapered oval face, narrow dark eyes with subtly raised outer corners, slender arched dark-red brows, a straight small nose and defined rose-red lips. Deep crimson hair is center parted into two curved face-framing locks and drawn into a very high long ponytail. The default original look has a flame-shaped gold crown with turquoise insets and a fine gold forehead chain.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1325,6 +2669,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "夭夜",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpyaoyevex",
+      "short": "dpyaoyevex, Chinese fantasy 3D animation frame.",
+      "head": "dpyaoyevex, Chinese fantasy 3D animation frame. A tapered angular oval face, narrow dark almond eyes with long outer corners, sharply angled dark brows, a straight nose and defined muted-red lips. Deep purple-black hair has a center split with two long straight locks framing the cheeks and a high long ponytail. The default original look has a gold V-shaped forehead ornament and a gold clasp at the high ponytail base.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1341,6 +2700,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "夭月",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpyaoyuevex",
+      "short": "dpyaoyuevex, Chinese fantasy 3D animation frame.",
+      "head": "dpyaoyuevex, a female character. Chinese fantasy 3D animation frame. A small round oval face with a rounded chin, large dark gray-blue eyes with soft upper lashes, fine dark gently arched brows, a short small nose and small pink lips. Straight blue-black hair is shoulder length, parted near the middle with a smooth uncovered forehead. A thin gold forehead chain holds a small pale blue gem; a tall openwork gold crown rises from the small rear bun, with pale blue round and dangling bead ornaments at the sides.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1357,6 +2731,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "小医仙",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpyixianvex",
+      "short": "dpyixianvex, Chinese fantasy 3D animation frame.",
+      "head": "dpyixianvex, Chinese fantasy 3D animation frame. Long straight silver-white hair with a side part and a violet flower beside the temple. A pale slender oval face with narrow violet-gray eyes, fine pale brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1373,6 +2762,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "慕青鸾",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpmuqingvex",
+      "short": "dpmuqingvex, Chinese fantasy 3D animation frame.",
+      "head": "dpmuqingvex, Chinese fantasy 3D animation frame. Dark green-black hair with short blunt bangs and a high gathered style. Bright green almond eyes, delicate brows and a small muted red mouth.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1389,6 +2793,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "曹颖",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpcaoyingvex",
+      "short": "dpcaoyingvex, Chinese fantasy 3D animation frame.",
+      "head": "dpcaoyingvex, Chinese fantasy 3D animation frame. Long dark plum-black hair with a side part. A slender pale face with long narrow dark eyes, vivid red eye shadow extending at the outer corners, strongly curved dark brows and deep red lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1405,6 +2824,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "月媚",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpyuemeivex",
+      "short": "dpyuemeivex, Chinese fantasy 3D animation frame.",
+      "head": "dpyuemeivex, a female character. Chinese fantasy 3D animation frame. A sharply tapered oval face with a narrow pointed chin, long blue-violet almond eyes with smoky violet eye shadow and heavy upper lashes, sharply arched dark brows, a straight narrow nose and dark red lips. Long cobalt-violet hair is swept diagonally across one side of her forehead and pinned behind the other ear by a branching gold vine ornament with small blue gems. Long gold tassel earrings hang beneath two blue beads.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1421,6 +2855,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "玄衣",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpxuanyivex",
+      "short": "dpxuanyivex, Chinese fantasy 3D animation frame.",
+      "head": "dpxuanyivex, Chinese fantasy 3D animation frame. A long softly tapered oval face, gray-green almond eyes with long dark lashes and subtly raised outer corners, full straight dark brows, a straight narrow nose and full sharply defined rose-red lips. Thick near-black hair is swept back with a side part, wavy cheek-framing locks, long loose lengths and silver wing-shaped ornaments beside the ears. The default original look has a blue-and-gold forehead tiara.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1437,6 +2886,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "琥嘉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dphujiavex",
+      "short": "dphujiavex, Chinese fantasy 3D animation frame.",
+      "head": "dphujiavex, a female character. Chinese fantasy 3D animation frame. A softly tapered heart-shaped face, gray-violet almond eyes with rose-purple eye shadow and long dark lashes, sharply arched dark brows, a small straight nose and full rose lips. A small red teardrop mark sits centrally on her forehead. Dark brown hair is swept back into a tall coiled braided bun, with narrow cheek-length locks, a gold ribbon wrapped around the bun and a small gold flower ornament beside it.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1453,6 +2917,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "琳菲",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dplinfeivex",
+      "short": "dplinfeivex, Chinese fantasy 3D animation frame.",
+      "head": "dplinfeivex, Chinese fantasy 3D animation frame. A softly tapered oval face, dark brown almond eyes, fine gently arched black brows, a small straight nose and small rosy lips. Jet-black hair forms a short rounded bob with a straight blunt fringe, thin longer cheek-framing strands and a small high bun held with purple bead ornaments.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1469,6 +2948,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "紫妍",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpziyanlongvex",
+      "short": "dpziyanlongvex, Chinese fantasy 3D animation frame.",
+      "head": "One mature adult woman. Clean cinematic 3D character portrait. A mature narrow oval face with a tapered chin, elongated golden almond eyes with long dark upper lashes and violet eye shadow, fine arched dark brows, a straight narrow nose and softly defined pink lips. Gold flame-like markings trace the outer eyelids and sweep across the forehead. Very long straight dark violet hair is drawn back from the face behind pointed ears, with thin cheek-framing locks. An elaborate openwork branching gold crown has a central red diamond gem, high antler-like tips, curved gold side prongs and small violet feather-shaped insets.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1485,6 +2979,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "纳兰嫣然",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpnalanvex",
+      "short": "dpnalanvex, Chinese fantasy 3D animation frame.",
+      "head": "dpnalanvex, Chinese fantasy 3D animation frame. Brown hair swept away from the forehead into a high tied style. A pale angular oval face with narrow dark eyes, defined straight brows and a small muted rose mouth.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1501,6 +3010,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "绿蛮",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dplumanvex",
+      "short": "dplumanvex, 3D Chinese animation frame. High black ponytail, dark green eye makeup and black face covering.",
+      "head": "dplumanvex, 3D Chinese animation frame. A sharply defined dark widow's peak, a black high ponytail held with a deep green band, long straight back lengths, strong upward dark brows, cool gray-green almond eyes, dense dark lashes and smoked green outer eyelids. A black leather-like face covering conceals her nose and mouth.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1517,6 +3041,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "美杜莎",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpmedusavex",
+      "short": "dpmedusavex, Chinese 3D animated fantasy series. Long straight dark hair and ornate gold crown.",
+      "head": "dpmedusavex, Chinese 3D animated fantasy series. Long black hair with loose cheek-framing strands beneath an ornate gold crown. Narrow upward-tilted dark eyes with warm red-brown shadow, fine dark brows, a slender nose, compact red lips and a softly tapered feminine jaw.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1533,6 +3072,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "花锦",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dphuajinvex",
+      "short": "dphuajinvex, Chinese fantasy 3D animation frame.",
+      "head": "dphuajinvex, Chinese fantasy 3D animation frame. A long tapered oval face, narrow dark reddish-brown eyes with dramatic lifted outer eyeliner, sharply arched dark-red eyebrows, a long straight nose and sharply defined red lips. Dark burgundy hair is swept back from a center split into a very high ornate bun with long straight lengths behind. A red branching floral mark is centered on the forehead. The original headpiece is a gold leaf circlet around the high bun with a fan of slender pale-pink and white petals spreading from the back of the bun; red flower-shaped drop earrings hang beside the ears. The default original look has a tall gold leaf-shaped crown and red flower-shaped earrings.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1549,6 +3103,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "苏媚",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpsumeivex",
+      "short": "dpsumeivex, Chinese fantasy 3D animation frame.",
+      "head": "dpsumeivex, a female character. Chinese fantasy 3D animation frame. A narrow angular oval face with a pointed chin, magenta-red almond eyes, lilac eye shadow and long dark upper lashes, slender sharply arched dark brows, a slim straight nose and full muted-rose lips. A tiny dark beauty mark lies beneath her right eye. Very dark olive-black straight hair has a middle part, curved cheek-framing fringe and two long straight front locks. A large forked gold wing-shaped hair ornament extends behind each temple.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1565,6 +3134,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "若琳",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpruolinvex",
+      "short": "dpruolinvex, 3D Chinese animation frame. Amber-brown eyes, long chestnut hair and a pale jade flower hair ornament.",
+      "head": "dpruolinvex, 3D Chinese animation frame. Softly tapered face, warm amber-brown almond eyes, smoothly arched brown brows, muted rose shadow along her upper lids, a fine straight nose and compact rose lips. Long chestnut hair with a soft side part, side-swept face-framing locks and a pale jade flower pin above one ear.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1581,6 +3165,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "萧玉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpxiaoyuvex",
+      "short": "dpxiaoyuvex, 3D Chinese animation frame. Long dark brown swept hair, brown almond eyes and a curved gold hair ornament.",
+      "head": "dpxiaoyuvex, 3D Chinese animation frame. A softly angular oval face with a tapered chin, deep brown almond eyes, long lashes, fine straight brown brows and compact rose-red lips. Long dark brown hair with one broad front sweep, face-framing strands and a curved gold blade-shaped hair clasp above the ear.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1597,6 +3196,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "萧薰儿",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpxunervex",
+      "short": "dpxunervex, Chinese fantasy 3D animation frame.",
+      "head": "dpxunervex, Chinese fantasy 3D animation frame. Long dark hair gathered partly up with pale silver ornaments. A soft pale oval face with dark almond eyes, slender brows and rose lips. A small centered forehead emblem of the selected animation look.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1613,6 +3227,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "蝶",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpdievex",
+      "short": "dpdievex, Chinese fantasy 3D animation frame.",
+      "head": "dpdievex, a female character. Chinese fantasy 3D animation frame. A softly tapered oval face with a small rounded chin, large clear blue eyes with long dark upper lashes, fine dark arched brows, a small straight nose and pink-red lips. Long dark brown-black hair is parted diagonally, drawn into a low gathered section behind her head, with two long straight front locks. Small leaf-shaped gold pins sit above her pointed ears, with tiny round gold stud earrings and cylindrical gold cuffs around her two front locks.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1629,6 +3258,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "雅妃",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpyafeivex",
+      "short": "dpyafeivex, Chinese 3D animated fantasy series. Deep auburn red updo and a red flame-shaped forehead mark.",
+      "head": "dpyafeivex, Chinese 3D animated fantasy series. The mature black-and-gold look with deep auburn red center-parted pinned hair, loose reddish face-framing locks and a small red flame-shaped forehead mark. Warm amber-green almond eyes, tapered eye corners with defined lashes, a fine nose, reddish lips and a tapered feminine chin.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1645,6 +3289,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "雪魅",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpxuemeivex",
+      "short": "dpxuemeivex, Chinese fantasy 3D animation frame.",
+      "head": "dpxuemeivex, Chinese fantasy 3D animation frame. A softly angular oval face, long gray-blue almond-shaped eyes, thin straight gray brows, a small straight nose and muted-pink lips. Smooth pale silver-blue hair is parted to one side, swept diagonally across the forehead, tucked behind one ear and worn long and straight. A small pale turquoise teardrop mark sits at the center of the forehead.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1661,6 +3320,21 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "青鳞",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpqinglinvex",
+      "short": "dpqinglinvex, Chinese fantasy 3D animation frame.",
+      "head": "One female character. Clean cinematic 3D character portrait. A softly tapered oval face with a small chin, large clear turquoise-green eyes with dark upper lashes, fine gently arched brown brows, a small straight nose and small vivid red lips. Dark chestnut-brown hair is swept diagonally across the forehead, with a long curved fringe beside one cheek and a high half-up ponytail. A gold-and-turquoise branching hair ornament secures the crown; slim teal-and-gold earrings frame her face.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1677,6 +3351,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "韩月",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dphanyuevex",
+      "short": "dphanyuevex, 3D Chinese animation frame. Pale lavender high ponytail, gray-violet eyes and small gold leaf hair ornaments.",
+      "head": "dphanyuevex, 3D Chinese animation frame. A softly tapered feminine oval face, gray-violet almond eyes with defined upper lashes, a small straight nose and rose lips. Very long pale lavender hair tied in a high ponytail, with a center part and long front locks. A small gold crescent ornament holds the ponytail and leaf-shaped gold pins sit near the temples.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1693,6 +3382,40 @@
       "source": "黑曜已发布说明",
       "short_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
       "head_status": "未核实本档整段文字单独实测；可参照对应版本的现有示例。",
+      "default": false
+    },
+    {
+      "work": "斗破苍穹",
+      "name": "韩雪",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dphanxuevex",
+      "short": "dphanxuevex, Chinese fantasy 3D animation frame.",
+      "head": "dphanxuevex, Chinese fantasy 3D animation frame. A softly rounded youthful face, large brown eyes with rounded inner corners, delicate curved lavender eyebrows, a small short nose and small pale-pink lips. Pale lavender hair has short separated bangs, two rounded side buns secured by small gold leaf pins and two straight longer cheek-framing sections.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "全载熙",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "jeonjaeheeqrc",
+      "short": "jeonjaeheeqrc, Korean webtoon illustration",
+      "head": "jeonjaeheeqrc, Korean webtoon illustration, youthful oval face with a softly pointed chin, brown eyes, dark chestnut hair with a smooth divided fringe and short face-framing strands",
+      "aliases": [
+        "Jeon Jaehee",
+        "전재희"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1717,6 +3440,25 @@
     {
       "work": "社团学姐",
       "name": "刘小冉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "yooeunheeqrc",
+      "short": "yooeunheeqrc, Korean webtoon illustration",
+      "head": "yooeunheeqrc, Korean webtoon illustration, soft youthful oval face with a narrow lower jaw, cool purple-gray eyes and defined upper lashes, straight burgundy hair with a broad blunt fringe, long burgundy lengths framing her cheeks",
+      "aliases": [
+        "Yoo Eunhee",
+        "유은희"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "刘小冉",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
       "trigger": "yooeunheeqrc",
@@ -1735,6 +3477,24 @@
     },
     {
       "work": "社团学姐",
+      "name": "团建问答主持女社员",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "cluborganizerqrc",
+      "short": "cluborganizerqrc, Korean webtoon illustration",
+      "head": "cluborganizerqrc, Korean webtoon illustration, softly oval face with a round chin, dark gray eyes with curved upper lashes, long dark hair with a middle part and smooth face-framing lengths",
+      "aliases": [
+        "团建问答主持女社员"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
       "name": "团建问答主持女社员（姓名待定）",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
@@ -1749,6 +3509,25 @@
       "short_status": "深色头发保留。短档发长及发缝有变化，原作中分成了斜刘海。",
       "head_status": "匹配参考的深发、中分、两侧波浪，以及略收窄下颌。眼睛在样图中比原作更圆。",
       "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "妍雅",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "yeonaqrc",
+      "short": "yeonaqrc, Korean webtoon illustration",
+      "head": "yeonaqrc, Korean webtoon illustration, softly rounded youthful face with a small chin, large gray-brown eyes behind thin round silver glasses, dark brown hair in a high bun with a dense straight fringe and short curved strands beside the cheeks",
+      "aliases": [
+        "Yeonah",
+        "연아"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1773,6 +3552,25 @@
     {
       "work": "社团学姐",
       "name": "安智英",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "anjiyoungqrc",
+      "short": "anjiyoungqrc, Korean webtoon illustration",
+      "head": "anjiyoungqrc, Korean webtoon illustration, soft oval face, brown-gray eyes, a straight brow-length chestnut-brown fringe, smooth dark brown hair with softly inward-curved ends framing the cheeks",
+      "aliases": [
+        "An Jiyoung",
+        "안지영"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "安智英",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
       "trigger": "anjiyoungqrc",
@@ -1792,6 +3590,25 @@
     {
       "work": "社团学姐",
       "name": "宋妍宇",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "songyeonwooqrc",
+      "short": "songyeonwooqrc, Korean webtoon illustration",
+      "head": "songyeonwooqrc, Korean webtoon illustration, narrow softly oval face, pale lavender eyes, long light lavender hair, a light fringe and side sections that frame her face",
+      "aliases": [
+        "Song Yeonwoo",
+        "송연우"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "宋妍宇",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
       "trigger": "songyeonwooqrc",
@@ -1806,6 +3623,26 @@
       "short_status": "浅淡发色和分束刘海可辨，短档偏灰棕且发长明显缩短。",
       "head_status": "辨识到银淡紫长发、淡紫眼及前额分束，侧面发色接近原作。",
       "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "朴世允",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "parkseyoonqrc",
+      "short": "parkseyoonqrc, Korean webtoon illustration",
+      "head": "parkseyoonqrc, Korean webtoon illustration, narrow oval face with a tapered chin, burgundy eyes with dark upper eyelashes, long nearly black hair with a straight rounded fringe and longer curved side locks, round dark glasses when worn, with a low side ponytail tied with a muted purple scrunchie in some scenes",
+      "aliases": [
+        "Park Seyoon",
+        "朴世允",
+        "박세윤"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1842,11 +3679,50 @@
         "박다영",
         "Park Dayoung"
       ],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "社团学姐",
+      "name": "朴多英",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "parkdayoungqrc",
+      "short": "parkdayoungqrc, a color webtoon panel from Circles",
+      "head": "parkdayoungqrc, a color webtoon panel from Circles, a softly rounded face tapering to a small chin, dark brown eyes with defined upper lashes, fine eyebrows, a small nose and compact lips, straight pale blonde hair with a dense fringe and shoulder-length peach-orange ends",
+      "aliases": [
+        "江郁涵",
+        "박다영",
+        "Park Dayoung"
+      ],
+      "form": "《社团学姐》后期原作彩漫版，台版江郁涵",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "李毅杰",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "jeonjaewooqrc",
+      "short": "jeonjaewooqrc, Korean manhwa panel. Dark brown center-parted fringe and muted gray-brown eyes.",
+      "head": "jeonjaewooqrc, Korean manhwa panel. A slim tapered face, gray-brown almond eyes, straight dark brows partly hidden by the fringe, and a small straight mouth. Short dark brown hair is softly parted near the center, with curved bangs over the brows and tidy sides above the ears.",
+      "aliases": [
+        "Jeon Jaewoo",
+        "전재우"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "社团学姐",
@@ -1870,6 +3746,22 @@
     {
       "work": "社团学姐",
       "name": "李毅杰的母亲",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "jaewoomotherqrc",
+      "short": "jaewoomotherqrc, Korean webtoon illustration",
+      "head": "jaewoomotherqrc, Korean webtoon illustration, mature oval face with soft cheeks, dark brown eyes, dark brown hair parted off-center with loose front strands curving around the face",
+      "aliases": [],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "李毅杰的母亲",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
       "trigger": "jaewoomotherqrc",
@@ -1881,6 +3773,25 @@
       "short_status": "保留偏分深栗棕及肩发、暖棕眼和成熟面部轮廓。",
       "head_status": "偏分的长脸侧发束、弧形眉和柔和眼型更接近第 200 话。出图含轻微半写实质感。",
       "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "李舒欣",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "kangsooyeonqrc",
+      "short": "kangsooyeonqrc, Korean webtoon illustration",
+      "head": "kangsooyeonqrc, Korean webtoon illustration, softly oval face with a fine chin, violet eyes with long upper lashes, a small beauty mark below the right eye, straight violet bangs and long purple hair shading toward muted burgundy at the ends",
+      "aliases": [
+        "Kang Sooyeon",
+        "강수연"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1905,6 +3816,25 @@
     {
       "work": "社团学姐",
       "name": "林佳瑜",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "kimgaeulqrc",
+      "short": "kimgaeulqrc, Korean webtoon illustration",
+      "head": "kimgaeulqrc, Korean webtoon illustration, softly rounded cheeks narrowing to a small chin, large warm brown eyes, light brown brows, warm light brown hair with a rounded wispy fringe and long face-framing sections",
+      "aliases": [
+        "Kim Gaeul",
+        "김가을"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "林佳瑜",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
       "trigger": "kimgaeulqrc",
@@ -1919,6 +3849,24 @@
       "short_status": "暖浅棕发色与薄刘海可辨，短档发尾变短，发量偏少。",
       "head_status": "保留暖浅棕长发、薄刘海和棕眼。完整档侧面接近参考的脸侧发束。",
       "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "浅金发女同事",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "blondeofficeqrc",
+      "short": "blondeofficeqrc, Korean webtoon illustration",
+      "head": "blondeofficeqrc, Korean webtoon illustration, rounded oval face with warm gray-brown eyes, shoulder-length light blonde hair and a layered fringe, with soft inward curves at the ends",
+      "aliases": [
+        "浅金发女同事"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -1942,6 +3890,25 @@
     {
       "work": "社团学姐",
       "name": "白佳贞",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "baekgainqrc",
+      "short": "baekgainqrc, Korean webtoon illustration",
+      "head": "baekgainqrc, Korean webtoon illustration, softly tapered face with defined upper lashes and violet-gray eyes, deep plum hair with a brow-length fringe and long sides around the face, two slim crossed hairpins beside the bangs when visible",
+      "aliases": [
+        "Baek Gain",
+        "백가인"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "白佳贞",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
       "trigger": "baekgainqrc",
@@ -1960,6 +3927,24 @@
     },
     {
       "work": "社团学姐",
+      "name": "长黑发女同事",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "longhairofficeqrc",
+      "short": "longhairofficeqrc, Korean webtoon illustration",
+      "head": "longhairofficeqrc, Korean webtoon illustration, soft oval face, dark gray eyes, long straight black hair parted at the middle with long face-framing sections",
+      "aliases": [
+        "长黑发女同事"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
       "name": "长黑发女同事（姓名待定）",
       "base": "Krea 2 RAW",
       "version": "v001-单角色",
@@ -1974,6 +3959,25 @@
       "short_status": "中分黑发和成熟椭圆脸可辨，短档把很长的头发缩短至耳下。",
       "head_status": "中分长直黑发、窄下颌和深灰眼可辨。侧面长发保持，便于与浅金发同事区分。",
       "source": "本机单角色最终权重及定种子原作对照",
+      "default": true
+    },
+    {
+      "work": "社团学姐",
+      "name": "陈钰琳",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "leeyerinqrc",
+      "short": "leeyerinqrc, Korean webtoon illustration",
+      "head": "leeyerinqrc, Korean webtoon illustration, mature oval face with a softly tapered jaw, gray-green eyes with defined upper lashes, a narrow nose, dark green hair with a dense brow-length fringe and long side lengths",
+      "aliases": [
+        "Lee Yerin",
+        "이예린"
+      ],
+      "form": "Krea 2 RAW 单角色 LoRA v001。2,000 步，Rank/Alpha 32/32。",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2010,11 +4014,32 @@
         "한나리",
         "Han Nari"
       ],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "社团学姐",
+      "name": "韩娜莉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "hannariqrc",
+      "short": "hannariqrc, a color webtoon panel from Circles",
+      "head": "hannariqrc, a color webtoon panel from Circles, a softly tapered face, warm brown almond-shaped eyes with defined upper lashes, gently arched eyebrows, a small nose and soft full lips, long ash-brown hair with a near-center part and long face-framing strands",
+      "aliases": [
+        "林映纯",
+        "林映純",
+        "한나리",
+        "Han Nari"
+      ],
+      "form": "《社团学姐》后期原作彩漫版，台版林映纯",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "美丽新世界",
@@ -2030,6 +4055,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "刘淑英",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "sukyorve",
+      "short": "sukyorve, Korean webtoon illustration.",
+      "head": "sukyorve, Korean webtoon illustration. Warm reddish-brown hair tied into a ponytail with thick blunt bangs. Large gray-brown almond eyes, dark curved brows, visible blush and a small rose mouth.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2046,6 +4086,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "周孝敏",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "hyominexa",
+      "short": "hyominexa, Korean webtoon illustration.",
+      "head": "hyominexa, Korean webtoon illustration. Straight near-black hair with a central part. Narrow violet eyes, slender dark brows and a small natural mouth.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2062,6 +4117,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "安小薇",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "somivorq",
+      "short": "somivorq, Korean webtoon illustration.",
+      "head": "somivorq, Korean webtoon illustration. Warm brown skin, swept-back silver-white hair with a long side lock, golden almond-shaped eyes, strong dark curved brows and muted peach lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2078,6 +4148,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "徐贞淑",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "jeongsuvexa",
+      "short": "jeongsuvexa, Korean webtoon illustration.",
+      "head": "jeongsuvexa, Korean webtoon illustration. Long straight dark purple-black hair with blunt bangs, large eyes behind round red-framed glasses, slender dark brows and soft pink lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2109,6 +4194,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "牟允贞",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "moyunvexa",
+      "short": "moyunvexa, Korean webtoon illustration.",
+      "head": "moyunvexa, Korean webtoon illustration. Layered wavy plum-violet bob with a side-swept fringe, violet eyes, gently lifted dark brows, a small rose mouth and white drop earrings.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2125,6 +4225,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "罗素莉",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "nasorexq",
+      "short": "nasorexq, Korean webtoon illustration.",
+      "head": "nasorexq, Korean webtoon illustration. An asymmetrical copper-brown bob with a sweeping side fringe, narrow dark eyes, slender curved dark brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2141,6 +4256,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "车珠希",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "juhivexa",
+      "short": "juhivexa, Korean webtoon illustration.",
+      "head": "juhivexa, Korean webtoon illustration. Long straight purple-black hair with a central part, narrow cool gray eyes, thin curved brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2157,6 +4287,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "金美庭",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "mijuvexa",
+      "short": "mijuvexa, Korean manhwa illustration. Deep violet side-parted bob and thin rectangular glasses.",
+      "head": "mijuvexa, Korean manhwa illustration. A tapered oval face with a small rounded chin, narrow violet-gray eyes behind thin rectangular metal-frame glasses, fine arched brows, defined upper lashes and rose-red lips. A deep violet layered bob with a pronounced off-center part, high swept front section and outward-curving shoulder-length tips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2203,6 +4348,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "美丽新世界",
+      "name": "陈书潾",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "seorivex",
+      "short": "seorivex, Korean webtoon illustration.",
+      "head": "seorivex, Korean webtoon illustration. Wavy blonde hair with separated curved bangs beneath a colorful floral headscarf, dark almond eyes, curved brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2219,6 +4379,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "三妙仙子",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxsanmiaovex",
+      "short": "zxsanmiaovex, Chinese 3D animated fantasy series.",
+      "head": "zxsanmiaovex, a female character in a Chinese 3D animated fantasy series. A short dark side-parted bob with a long lock covering one eye, dark green ornament centered above the brows, deep plum lips and a long dark teardrop earring.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2235,6 +4410,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "三尾妖狐",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxsanweiverq",
+      "short": "zxsanweiverq, Chinese 3D animated fantasy series.",
+      "head": "zxsanweiverq, a female character in a Chinese 3D animated fantasy series. Long dark violet hair gathered high with ornate dangling hairpieces, a central forehead ornament with small red marks, large violet-red eyes, delicate curved brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2251,6 +4441,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "小环",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxxiaohuanverq",
+      "short": "zxxiaohuanverq, Chinese 3D animated fantasy series.",
+      "head": "zxxiaohuanverq, Chinese 3D animated fantasy series. A soft tapered face with brown almond eyes, dark curved brows and small rose lips. Long dark chestnut hair in a high half-up style with loose cheek-framing locks and fine braided strands decorated with small red and green beads.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2267,6 +4472,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "小白",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxxiaobaivex",
+      "short": "zxxiaobaivex, Chinese 3D animated fantasy series.",
+      "head": "zxxiaobaivex, a female character in a Chinese 3D animated fantasy series. Long white hair swept partly up in an ornate white style, red eyes, slender brows, rich red lips and a small red decorative forehead motif.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2283,6 +4503,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "幽姬",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxyoujivex",
+      "short": "zxyoujivex, Chinese 3D animated fantasy series.",
+      "head": "zxyoujivex, a female character in a Chinese 3D animated fantasy series. Dark violet-black hair swept high with silver ornaments, a silver curved forehead band, narrow violet-gray eyes and a translucent dark violet veil covering the nose and mouth.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2299,6 +4534,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "文敏",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxwenminverq",
+      "short": "zxwenminverq, Chinese 3D animated fantasy series.",
+      "head": "zxwenminverq, a female character in a Chinese 3D animated fantasy series. Long dark brown hair with a central part, loose locks beside the cheeks and a delicate angular forehead chain with a central dark red jewel. Dark almond eyes, straight slender brows and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2315,6 +4565,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "水月大师",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxshuiyuevex",
+      "short": "zxshuiyuevex, Chinese 3D animated fantasy series.",
+      "head": "zxshuiyuevex, Chinese 3D animated fantasy series. A narrow feminine oval face, dark almond eyes with warm reddish shadow, fine arched brows, a straight nose, muted red lips and a thin vertical red forehead mark. Swept-up dark hair with looped side sections, a silver cloud-shaped forehead ornament and slim dangling silver earrings.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2331,6 +4596,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "燕虹",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxyanhongverq",
+      "short": "zxyanhongverq, Chinese 3D animated fantasy series.",
+      "head": "zxyanhongverq, a female character in a Chinese 3D animated fantasy series. A youthful soft oval face with large dark violet eyes, fine curved brows and natural rose lips. Dark center-parted hair beneath a white embroidered hood and a thin gold forehead circlet.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2347,6 +4627,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "玲珑",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxlinglongverq",
+      "short": "zxlinglongverq, Chinese 3D animated fantasy series.",
+      "head": "zxlinglongverq, a female character in a Chinese 3D animated fantasy series. Dark center-parted hair beneath an elaborate gold radiating headdress, a centered forehead jewel and delicate forehead chains, red eye shadow, slender curved brows and muted red lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2363,6 +4658,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "田灵儿",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxtianlingvex",
+      "short": "zxtianlingvex, Chinese 3D animated fantasy series.",
+      "head": "zxtianlingvex, a female character in a Chinese 3D animated fantasy series. A youthful soft oval face with dark almond eyes and natural pink lips. Long dark hair tied half-up with pale gold ornaments, loose center-parted forehead locks and a small hanging forehead chain.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2379,6 +4689,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "碧瑶",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxbiyaovex",
+      "short": "zxbiyaovex, Chinese 3D animated fantasy series.",
+      "head": "zxbiyaovex, a female character in a Chinese 3D animated fantasy series. A youthful soft oval face with large dark eyes, delicate brows and a small pink mouth. Dark hair with wispy short bangs and green floral ornaments at the sides.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2395,6 +4720,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "苏茹",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxsuruverq",
+      "short": "zxsuruverq, Chinese 3D animated fantasy series.",
+      "head": "zxsuruverq, a female character in a Chinese 3D animated fantasy series. Dark brown-black hair gathered into a low formal bun with small gold hairpieces, loose long strands beside the temples and green jade earrings. A soft oval face with dark almond eyes and muted rose lips.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2411,6 +4751,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "金瓶儿",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxjinpingvex",
+      "short": "zxjinpingvex, Chinese 3D animated fantasy series.",
+      "head": "zxjinpingvex, a female character in a Chinese 3D animated fantasy series. Dark plum-brown hair gathered into a formal updo, silver curved forehead jewelry, narrow violet eyes with strong rose eye shadow, and a translucent pale violet face veil with a delicate gold nose-chain ornament.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2427,6 +4782,21 @@
       "source": "黑曜已发布说明",
       "short_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
       "head_status": "本次发布文字未重新出图；原页面图片属于历史示例。",
+      "default": false
+    },
+    {
+      "work": "诛仙",
+      "name": "陆雪琪",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zxxueqivex",
+      "short": "zxxueqivex, Chinese 3D animated fantasy series.",
+      "head": "zxxueqivex, a female character in a Chinese 3D animated fantasy series. Long center-parted blue-black hair gathered half-up with slim silver ornaments, narrow violet-gray eyes, straight fine brows, muted rose lips and a small pale decorative motif at the center of the forehead.",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
     },
     {
@@ -2441,11 +4811,29 @@
       "aliases": [
         "Annerose"
       ],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "钢铁的魔女",
+      "name": "安妮萝洁",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "annerosevajraqrc",
+      "short": "annerosevajraqrc, an animation frame from the Witch of Steel Annerose OVA",
+      "head": "annerosevajraqrc, an animation frame from the Witch of Steel Annerose OVA, an adult woman with a softly tapered face, amber-gold almond-shaped eyes, a straight narrow nose, a small defined mouth, long straight navy-black hair, dense straight bangs with pointed strands, and long pointed ears",
+      "aliases": [
+        "Annerose"
+      ],
+      "form": "ZIZ《钢铁的魔女安妮萝洁》OVA 版",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "黑兽",
@@ -2457,11 +4845,27 @@
       "head": "celestinelucqrc, an animation frame from the original Kuroinu OVA, an adult high elf woman with a slender tapered face, green almond-shaped eyes, long straight pale blonde hair parted near the middle with loose strands framing her face, long pointed ears with small gold earrings, a green wreath of leaves and paired gold forehead ornaments",
       "form": "《黑兽》原版 OVA 的高等精灵女王",
       "aliases": [],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "黑兽",
+      "name": "塞蕾丝汀",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "celestinelucqrc",
+      "short": "celestinelucqrc, an animation frame from the original Kuroinu OVA",
+      "head": "celestinelucqrc, an animation frame from the original Kuroinu OVA, an adult high elf woman with a slender tapered face, green almond-shaped eyes, long straight pale blonde hair parted near the middle with loose strands framing her face, long pointed ears with small gold earrings, a green wreath of leaves and paired gold forehead ornaments",
+      "aliases": [],
+      "form": "《黑兽》原版 OVA 的高等精灵女王",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     },
     {
       "work": "黑兽",
@@ -2473,11 +4877,102 @@
       "head": "olgadiscqrc, an animation frame from the original Kuroinu OVA, an adult dark elf woman with deep warm brown skin, a narrow angular face, a visible amber to reddish brown eye, very long straight black hair with heavy side-swept bangs covering the other eye, long pointed ears with small gold hoop earrings, a silver-white crested crown and a narrow silver forehead chain with violet stones and a central red gem",
       "form": "《黑兽》原版 OVA 的暗精灵女王",
       "aliases": [],
-      "default": true,
+      "default": false,
       "advisory": "换装按同版本保留关键头部身份。发布样图使用 Krea 2 Anime，角色 LoRA 0.9，黑曜动漫二次元 0.3。",
       "source": "黑曜已发布说明与本机成图验收",
       "short_status": "发布默认短档。本批十张样图统一使用完整头部档，短档未在本批单独实测。",
       "head_status": "完整头部档已用原装正背面及八套换装实测。"
+    },
+    {
+      "work": "黑兽",
+      "name": "奥尔加",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "olgadiscqrc",
+      "short": "olgadiscqrc, an animation frame from the original Kuroinu OVA",
+      "head": "olgadiscqrc, an animation frame from the original Kuroinu OVA, an adult dark elf woman with deep warm brown skin, a narrow angular face, a visible amber to reddish brown eye, very long straight black hair with heavy side-swept bangs covering the other eye, long pointed ears with small gold hoop earrings, a silver-white crested crown and a narrow silver forehead chain with violet stones and a central red gem",
+      "aliases": [],
+      "form": "《黑兽》原版 OVA 的暗精灵女王",
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "黑暗圣经",
+      "name": "伊万里胡桃",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "imariveli",
+      "short": "imariveli, early 2000s Japanese cel-style anime",
+      "head": "imariveli, early 2000s Japanese cel-style anime, a softly tapered face with a small rounded chin, large blue-green eyes with a dark upper lash line, slim brown brows, a small straight nose and soft pale lips, warm chestnut hair with layered pointed bangs, a high side ponytail on her right held with a round coral-pink hair tie, and short cheek-framing locks",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "黑暗圣经",
+      "name": "佐伯香织",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "saekimira",
+      "short": "saekimira, early 2000s Japanese cel-style anime",
+      "head": "saekimira, early 2000s Japanese cel-style anime, a narrow oval face with a pointed chin, sharp violet almond eyes with a defined dark upper lash line, slim angled golden-brown brows, a straight narrow nose, a small mouth, and long golden-blonde hair in a high ponytail held by a dark band, with split layered bangs and straight chin-length side locks",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "黑暗圣经",
+      "name": "北见丽华",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "kitamirune",
+      "short": "kitamirune, early 2000s Japanese cel-style anime",
+      "head": "kitamirune, early 2000s Japanese cel-style anime, a mature tapered oval face, narrow blue eyes with prominent dark upper lashes, fine angled brows, a slim straight nose, muted plum lipstick, and a chin-length golden-blonde bob with a slightly offset part, side-swept pointed sections and inward-turned ends",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "黑暗圣经",
+      "name": "白木里香",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "shirakione",
+      "short": "shirakione, early 2000s Japanese cel-style anime",
+      "head": "shirakione, early 2000s Japanese cel-style anime, a soft oval face with full cheek contours and a small tapered chin, wide green eyes with curved dark upper lash lines, thin light brown brows, a small narrow nose, soft pale pink lips, and long golden-blonde hair worn loose, with a center opening in the bangs and two slender spiral side locks framing her face",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "黑暗圣经",
+      "name": "高城宽子",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "takashiriva",
+      "short": "takashiriva, early 2000s Japanese cel-style anime",
+      "head": "takashiriva, early 2000s Japanese cel-style anime, an elongated oval face tapering to a defined chin, violet almond-shaped eyes with thin dark upper lash lines, slender dark crimson brows, a narrow straight nose, muted rose lips, and long straight deep red hair with layered pointed bangs and slim cheek-framing strands; small pale green earrings where visible",
+      "aliases": [],
+      "source": "单角色融合权重，沿用原条目图片",
+      "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
+      "short_status": "沿用原版短档，融合版未单独测试该档。",
+      "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
     }
   ]
 }
