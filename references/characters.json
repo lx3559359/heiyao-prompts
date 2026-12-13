@@ -1917,6 +1917,24 @@
       "default": true
     },
     {
+      "work": "凡人修仙传",
+      "name": "韩母",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "fr_hanmother",
+      "aliases": [
+        "韩立母亲"
+      ],
+      "form": "韩家母亲原动画版。",
+      "short": "fr_hanmother, 3D donghua still.",
+      "head": "fr_hanmother, 3D donghua still. A middle-aged woman with an oval face, fine creases around dark brown eyes and brow, thin arched eyebrows, soft cheek hollows and narrow lips. Dark hair streaked with gray, swept back into a high round bun with loose wisps along her temples.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。保留灰白鬓发和面部细纹，换装沿用朴素乡居常服。"
+    },
+    {
       "work": "剑星",
       "name": "伊芙",
       "base": "Krea 2",
@@ -1930,6 +1948,24 @@
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
+    },
+    {
+      "work": "天行九歌",
+      "name": "焰灵姬",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "yanlivora",
+      "aliases": [
+        "Yan Lingji"
+      ],
+      "form": "动画原版。",
+      "short": "yanlivora, Chinese historical 3D animation.",
+      "head": "yanlivora, Chinese historical 3D animation. An elongated oval face tapering to a fine chin, slender angled dark brows, long narrow almond eyes with blue-gray irises, extended dark lashes, red shadow at the outer corners, a straight nose and small defined red lips. Long straight black hair with two separated face-framing strands, a raised gathered crown and slender red pins in the red costume.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测，镜头偏近",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
     },
     {
       "work": "夫妻成长日记",
@@ -1966,6 +2002,24 @@
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
+    },
+    {
+      "work": "完美世界",
+      "name": "柳神",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "liushenya",
+      "aliases": [
+        "Liu Shen"
+      ],
+      "form": "白绿人形版。",
+      "short": "liushenya, Chinese 3D fantasy animation.",
+      "head": "liushenya, Chinese 3D fantasy animation. An elongated oval face with a delicate chin, fine angled brows, dark almond-shaped eyes, long lashes and vivid red lips. A luminous green mark above the brows, long center-parted black hair with teal strands, a gold and green leaf-like crown with a circular arc, geometric dangling gold earrings.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
     },
     {
       "work": "寄宿日记",
@@ -3153,6 +3207,24 @@
     },
     {
       "work": "斗破苍穹",
+      "name": "萧媚",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "dpxiaomeivex",
+      "aliases": [
+        "Xiao Mei"
+      ],
+      "form": "紫红齐刘海圆盘髻的红衣造型，换装示例采用成年形象。",
+      "short": "dpxiaomeivex, Chinese fantasy 3D animation frame.",
+      "head": "dpxiaomeivex, Chinese fantasy 3D animation frame. A soft oval face tapering to a small chin, large dark reddish brown almond eyes, dark upper lashes and fine dark brows, a short straight nose and small rose lips. Dark burgundy hair with thick straight blunt bangs, two narrow cheek locks and a smooth high round bun with a red band.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测，发色偏暗，完整档更稳定",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗破苍穹",
       "name": "萧玉",
       "base": "Krea 2",
       "version": "v001",
@@ -3398,6 +3470,222 @@
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
       "default": true
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "千仞雪",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "qianvaelis",
+      "aliases": [
+        "Qian Renxue"
+      ],
+      "form": "金发天使版。",
+      "short": "qianvaelis, Chinese 3D fantasy animation.",
+      "head": "qianvaelis, Chinese 3D fantasy animation. A narrow oval face with a small pointed chin, high slanting brows, elongated cool blue eyes with dark winged upper lashes, a fine straight nose and defined pink-red lips. Waist-length golden blonde hair with a center part, two long loose face-framing locks and gathered side sections held by gold ornaments. A pointed gold forehead diadem and high matching side pieces.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "唐月华",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "tangmelvi",
+      "aliases": [
+        "Tang Yuehua"
+      ],
+      "form": "月轩版。",
+      "short": "tangmelvi, Chinese 3D fantasy animation.",
+      "head": "tangmelvi, Chinese 3D fantasy animation. An oval face with delicate cheekbones, slim arched brows, light blue-gray eyes and rose lips. Pale silver-blue hair in elaborate coiled buns with long straight cheek locks, a gold openwork hairpiece, a jeweled forehead chain and dangling earrings.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "宁荣荣",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "ningveria",
+      "aliases": [
+        "Ning Rongrong"
+      ],
+      "form": "成年九彩版。",
+      "short": "ningveria, Chinese 3D fantasy animation.",
+      "head": "ningveria, Chinese 3D fantasy animation. Soft oval face with a small chin, large bright blue eyes, curved brown eyebrows, fine lashes and rose lips. Long chestnut hair parted at the center with face-framing strands. In the celestial form she wears silver filigree hair ornaments with long dangling chains and a turquoise diamond at the forehead.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测，眼色偏暖，建议完整档",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "小舞",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "xiaowunel",
+      "aliases": [
+        "Xiao Wu"
+      ],
+      "form": "成年复活版。",
+      "short": "xiaowunel, Chinese 3D fantasy animation.",
+      "head": "xiaowunel, Chinese 3D fantasy animation. A delicate oval face with a small chin, gently curved brows, large warm brown eyes with fine dark upper lashes, a tiny straight nose and softly defined pink lips. Deep brown hair with a fringe, wispy strands at the cheeks, a very long high ponytail, silver floral hair ornaments and upright pink-lined rabbit ears when visible.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "朱竹清",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "zhunevra",
+      "aliases": [
+        "Zhu Zhuqing"
+      ],
+      "form": "成年黑衣版。",
+      "short": "zhunevra, Chinese 3D fantasy animation.",
+      "head": "zhunevra, Chinese 3D fantasy animation. An oval face with a tapered chin, dark arched brows, large dark violet eyes with long lashes, rosy lips and a small forehead ornament. Long dark hair with two pointed coiled buns high on the head and loose locks framing the cheeks.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "柳二龙",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "liueraly",
+      "aliases": [
+        "Liu Erlong"
+      ],
+      "form": "蓝霸学院时期。",
+      "short": "liueraly, Chinese 3D fantasy animation.",
+      "head": "liueraly, Chinese 3D fantasy animation. A long oval face with a fine jaw, angled dark eyebrows, narrow dark eyes with pronounced eyeliner, a straight nose and deep red lips. Long straight near-black hair with a side part and a long lock sweeping down one cheek.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "波赛西",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "boselvra",
+      "aliases": [
+        "Bo Saixi"
+      ],
+      "form": "海神岛大祭司版。",
+      "short": "boselvra, Chinese 3D fantasy animation.",
+      "head": "boselvra, Chinese 3D fantasy animation. A narrow oval face with a pointed chin, fine arching eyebrows, long lashes, violet eyes with rose eye shadow and berry-pink lips. Long silver-white hair and a branching openwork silver crown with a red central jewel and thin chains across the forehead.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "胡列娜",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "hulnerya",
+      "aliases": [
+        "Hu Liena"
+      ],
+      "form": "嘉陵关时期。",
+      "short": "hulnerya, Chinese 3D fantasy animation.",
+      "head": "hulnerya, Chinese 3D fantasy animation. A tapered oval face with high cheekbones, angled dark brows, almond-shaped amber-brown eyes with dark eyeliner and rosy lips. Short copper-blonde bob swept across one side of the forehead, curved ends and a fine gold headband with a raised wing-shaped ornament.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "斗罗大陆",
+      "name": "阿银",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "ayinsora",
+      "aliases": [
+        "A Yin"
+      ],
+      "form": "成年人形版。",
+      "short": "ayinsora, Chinese 3D fantasy animation.",
+      "head": "ayinsora, Chinese 3D fantasy animation. A softly tapered face, delicate curved brows, large blue eyes with long lashes, a small straight nose and soft pink lips. Long flowing blue hair swept up on one side, silver leaf-shaped hair ornament, small silver ear jewelry.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测，发色偏黑，请用完整档",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "最终幻想 VII 重制版",
+      "name": "蒂法",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "tifavelyn",
+      "aliases": [
+        "Tifa Lockhart"
+      ],
+      "form": "《最终幻想 VII 重制版》。",
+      "short": "tifavelyn, Final Fantasy VII Remake, cinematic 3D game render.",
+      "head": "tifavelyn, Final Fantasy VII Remake, cinematic 3D game render. A softly tapered oval face, dark fine brows, dark reddish brown almond eyes with dark upper lashes, a straight narrow nose and a small rose mouth. Long straight near-black hair with a side part, diagonal fringe and long separated cheek locks. Small drop earrings.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "灵笼",
+      "name": "白月魁",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "baimakyra",
+      "aliases": [
+        "Bai Yuekui"
+      ],
+      "form": "白色短发与毛领外套。",
+      "short": "baimakyra, Cinematic Chinese sci-fi 3D animation.",
+      "head": "baimakyra, Cinematic Chinese sci-fi 3D animation. A smooth oval face with a tapered jaw and small chin, straight dark fine brows, large dark cool-toned eyes with sharply lined outer corners, a short straight nose and small pink lips. A short silvery white bob cut above the jaw with fine pointed ends and straight short bangs.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测，瞳色偏暖",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "生化危机 4 重制版",
+      "name": "艾达·王",
+      "base": "Krea 2",
+      "version": "v002",
+      "trigger": "adaveriq",
+      "aliases": [
+        "Ada Wong"
+      ],
+      "form": "《生化危机 4 重制版》。",
+      "short": "adaveriq, Resident Evil 4 Remake, cinematic 3D game render.",
+      "head": "adaveriq, Resident Evil 4 Remake, cinematic 3D game render. A tapered oval face with high cheekbones, slender dark brows, deep brown almond eyes accented by dark liner, a straight fine nose and defined muted rose lips. Sleek black hair cut in an asymmetrical jaw-length bob with a long side-swept fringe, partly tucked behind one ear.",
+      "source": "优云 Krea 2 RAW 1200 步原版与三项风格逐层 SVD 融合",
+      "default": true,
+      "short_status": "已实测正面",
+      "head_status": "已核验原服近景、中景、远景和两套换装。",
+      "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
     },
     {
       "work": "社团学姐",
