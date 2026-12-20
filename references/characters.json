@@ -1742,6 +1742,22 @@
     },
     {
       "work": "凡人修仙传",
+      "name": "蛮胡子",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "manhuzyr",
+      "aliases": [],
+      "form": "虚天殿 · 蓝袍金甲常态",
+      "short": "manhuzyr, 3D donghua still.",
+      "head": "manhuzyr, 3D donghua still. A broad older man with a square weathered face, deep forehead lines, thick swept gray eyebrows, narrow deep-set eyes and a broad nose. Receding hairline with long swept-back gray hair, long gray handlebar mustache and a very thick wavy beard.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 中性正面头像",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
+    },
+    {
+      "work": "凡人修仙传",
       "name": "辛如音",
       "base": "Krea 2",
       "version": "v001",
@@ -1999,6 +2015,22 @@
       "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。保留灰白鬓发和面部细纹，换装沿用朴素乡居常服。"
     },
     {
+      "work": "凡人修仙传",
+      "name": "韩立",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "hanlivyr",
+      "aliases": [],
+      "form": "元婴期 · 慕兰篇青灰袍",
+      "short": "hanlivyr, 3D donghua still.",
+      "head": "hanlivyr, 3D donghua still. A young man with an oval face tapering to a firm chin, dark level brows, almond-shaped dark eyes, a straight nose and thin natural lips. Long dark brown hair is swept back in a half-up knot set with a narrow pin and red tie, with loose temple strands.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 中性正面头像",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
+    },
+    {
       "work": "剑星",
       "name": "伊芙",
       "base": "Krea 2",
@@ -2011,6 +2043,22 @@
       "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "吞噬星空",
+      "name": "罗峰",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "luofengvyr",
+      "aliases": [],
+      "form": "247–254集 · 黑金甲短发人形",
+      "short": "luofengvyr, Chinese 3D science fiction animation.",
+      "head": "luofengvyr, Chinese 3D science fiction animation. A young man with a long angular face, a firm tapered jaw, dark close-set eyes under sharply angled black brows, a high straight nose, thin lips and short swept-back black hair with tightly trimmed sides.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 中性正面头像",
+      "head_status": "已实测 · 原服三景与七套换装",
       "default": true
     },
     {
@@ -2084,6 +2132,22 @@
       "short_status": "已实测正面",
       "head_status": "已核验原服近景、中景、远景和两套换装。",
       "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "完美世界",
+      "name": "石昊",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "shihaovek",
+      "aliases": [],
+      "form": "帝关段 · 第284–288集蓝袍、额前银色发缕",
+      "short": "shihaovek, Chinese 3D fantasy animation.",
+      "head": "shihaovek, Chinese 3D fantasy animation. A young man with an angular face, broad slanted dark brows, long steel blue eyes, a straight nose and sharply defined lips. His long black hair has two silver forelocks and a raised half ponytail secured by a small gold crown.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 中性正面头像",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
     },
     {
       "work": "寄宿日记",
@@ -2555,6 +2619,22 @@
       "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "师兄啊师兄",
+      "name": "酒玖",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "jiujiuva",
+      "aliases": [],
+      "form": "收官段 · 赤金额饰与眉心焰纹",
+      "short": "jiujiuva, Chinese 3D fantasy animation.",
+      "head": "jiujiuva, Chinese 3D fantasy animation. A woman with an oval face, a pointed chin, high dark brows, long dark eyes with red shadow, a red flame-shaped brow mark, a small nose and red lips. Black hair tied high in a long ponytail, gold and red crown and long multicolored earrings.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。简短档近景发冠顶部裁切，完整头部档建议额外留出头顶空间。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 简短档近景发冠顶部裁切，完整头部档建议额外留出头顶空间。",
+      "head_status": "已实测 · 原服三景与七套换装",
       "default": true
     },
     {
@@ -3748,6 +3828,22 @@
       "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
     },
     {
+      "work": "武动乾坤",
+      "name": "林动",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "lindongvor",
+      "aliases": [],
+      "form": "第七季道宗，白披肩金边黑衣成年林动",
+      "short": "lindongvor, Chinese 3D fantasy animation.",
+      "head": "lindongvor, Chinese 3D fantasy animation. A young man with a broad angular jaw, high cheekbones, straight thick dark eyebrows, gray eyes, a straight nose and softly defined lips. Dark brown hair swept up at the front with long loose side locks and long hair gathered behind.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 中性正面头像",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
+    },
+    {
       "work": "灵笼",
       "name": "白月魁",
       "base": "Krea 2",
@@ -3782,6 +3878,22 @@
       "short_status": "已实测正面",
       "head_status": "已核验原服近景、中景、远景和两套换装。",
       "advisory": "本版示例采用完整头部档，角色强度 0.90，Krea 2 Turbo 四步加速 LoRA 强度 1.00。已在正文写入触发词时关闭自动带词。"
+    },
+    {
+      "work": "画江湖之不良人",
+      "name": "降臣",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "jiangchenva",
+      "aliases": [],
+      "form": "第七季 · 红发白绒头饰",
+      "short": "jiangchenva, Chinese 3D fantasy animation.",
+      "head": "jiangchenva, Chinese 3D fantasy animation. A woman with an angular tapered face, arched dark reddish brows, amber eyes with extended red liner, a small straight nose and deep red lips. Long copper-red hair with loose temple strands, a white fur headdress bearing a gold skull ornament, dangling forehead chains and turquoise ties.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。换装仍易带出配饰，建议用完整头部档并明确领口、袖口及腰线。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 换装仍易带出配饰，建议用完整头部档并明确领口、袖口及腰线。",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
     },
     {
       "work": "社团学姐",
@@ -4427,6 +4539,22 @@
     },
     {
       "work": "神印王座",
+      "name": "圣采儿",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "caeryntha",
+      "aliases": [],
+      "form": "第208集 · 结局成年造型",
+      "short": "caeryntha, Chinese 3D fantasy animation.",
+      "head": "caeryntha, Chinese 3D fantasy animation. A young woman with a delicate oval face and small tapered chin, pale skin, thin arched brows, long dark upper lashes, violet eyes, a small straight nose and soft pink lips. Long silvery white hair falls behind her shoulders, with parted curved bangs and narrow side locks.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。简短档正面出现深棕发，未还原银白发。建议用完整头部档。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 简短档正面出现深棕发，未还原银白发。建议用完整头部档。",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
+    },
+    {
+      "work": "神印王座",
       "name": "龙皓晨",
       "base": "Krea 2",
       "version": "v002",
@@ -4438,6 +4566,22 @@
       "advisory": "融合权重 1.00，另挂 Krea 2 Turbo 四步加速 1.00。两档任选其一，示例采用完整头部档。",
       "source": "黑曜 Krea 2 角色 LoRA v002",
       "short_status": "未单独实测",
+      "head_status": "已实测 · 原服三景与七套换装",
+      "default": true
+    },
+    {
+      "work": "秦时明月",
+      "name": "盖聂",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "genievor",
+      "aliases": [],
+      "form": "《新秦时明月》重制版，机关城时期成年盖聂",
+      "short": "genievor, Chinese 3D martial arts animation.",
+      "head": "genievor, Chinese 3D martial arts animation. A man with a long angular face and a squared chin, heavy angled black brows, narrow dark eyes, a prominent straight nose and thin lips. Straight black hair parts near the middle, with long face-framing sections and a low tied tail.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。两档眉骨和下颌都较素材硬朗。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 两档眉骨和下颌都较素材硬朗。",
       "head_status": "已实测 · 原服三景与七套换装",
       "default": true
     },
@@ -4918,6 +5062,22 @@
       "advisory": "推荐融合权重 1.0。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
+      "default": true
+    },
+    {
+      "work": "诛仙",
+      "name": "张小凡",
+      "base": "Krea 2",
+      "version": "v004",
+      "trigger": "xiaofanvyr",
+      "aliases": [],
+      "form": "最终季重返大竹峰后的成年蓝袍造型",
+      "short": "xiaofanvyr, A male character in a Chinese 3D animated fantasy series.",
+      "head": "xiaofanvyr, A male character in a Chinese 3D animated fantasy series. A young man with a long tapered face, straight thick dark brows, narrow brown eyes, a slender nose, defined rose lips and long center-parted black hair drawn back at the crown, with fine loose side locks and small silver hair clasps.",
+      "advisory": "融合成品 1.00，另挂 Krea 2 Turbo 四步加速 1.00。完整头部档用于原服及换装。",
+      "source": "黑曜 Krea 2 角色 LoRA v004",
+      "short_status": "已实测 · 中性正面头像",
+      "head_status": "已实测 · 原服三景与七套换装",
       "default": true
     },
     {
