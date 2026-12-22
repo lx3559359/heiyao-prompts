@@ -1064,7 +1064,23 @@
       "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
-      "default": true
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "宋玉",
+      "base": "Krea 2",
+      "trigger": "syrvex",
+      "short": "syrvex, 3D donghua still.",
+      "head": "syrvex, 3D donghua still. Her slim oval face has a softly tapered jaw, a small straight nose and long almond-shaped eyes with cool blue-grey irises. Softly arched dark brows, a thin black upper lash line with a short lifted flick, long separated upper lashes, fine lower lashes, pale peach-pink eyeshadow with a narrow glint of champagne shimmer, a subtle rosy flush high on her cheeks and softly glossy rose-red gradient lips. Long dark center-parted hair worn half up, fine loose strands at the temples, a curled ivory crest on top and sculpted white wing-shaped ornaments below both temples.",
+      "form": "落云宗白凤峰浅青衣版，冷灰蓝瞳、浅粉眼影细闪和渐变玫瑰色唇。",
+      "version": "v013",
+      "source": "《凡人修仙传》宋玉 v013 融合版使用说明",
+      "default": true,
+      "short_status": "本次未单独测试简短档。",
+      "head_status": "固定种子下对照原服、抹胸短裙和皮夹克短裤，近景保留眼妆、唇色和白翼。全身可见鞋靴，近景有时会裁到冠顶。",
+      "advisory": "Krea 2 Turbo，四步加速 LoRA 1.00，融合版 v013 1.00。4 步，CFG 1，Euler / simple，降噪 1.00。关闭原角色和额外风格槽。推荐完整头部档。换装时保留浅桃粉眼影、香槟细闪、玫瑰渐变唇与两侧白翼。另写新衣领口和袖型，删去原装披袖与红绳颈饰。",
+      "aliases": []
     },
     {
       "work": "凡人修仙传",
@@ -1460,7 +1476,23 @@
       "advisory": "推荐融合权重 0.9。角色与四项风格已融合。融合权重版本更新，沿用原条目图片。",
       "short_status": "沿用原版短档，融合版未单独测试该档。",
       "head_status": "沿用原版头部档，融合版未单独测试该档。",
-      "default": true
+      "default": false
+    },
+    {
+      "work": "凡人修仙传",
+      "name": "紫灵",
+      "base": "Krea 2",
+      "trigger": "zelyvor",
+      "short": "zelyvor, 3D donghua still.",
+      "head": "zelyvor, 3D donghua still. Her unveiled face is a softly tapered oval with violet almond eyes, fine arched dark brows, a straight slender nose and muted rose lips. A single tiny dark mole lies just below the outer corner of her own left eye, on the right side of the image. Long center-parted black hair gathered half up with fine gold hair jewelry, loose cheek-framing strands and small blue drops.",
+      "form": "白衣蓝缘露脸版，左眼外眼角下一颗小痣，正脸在画面右侧。",
+      "version": "v012",
+      "source": "《凡人修仙传》紫灵 v012 融合版使用说明",
+      "default": true,
+      "short_status": "本次未单独测试简短档。",
+      "head_status": "原服、红裙、夹克配短裤和衬衫的正脸复测均有本人左眼外角下方单痣。部分构图有浅痕或边缘不清，全身图难以判断泪痣。",
+      "advisory": "Krea 2 Turbo，四步加速 LoRA 1.00，融合版 v012 1.00。4 步，CFG 1，Euler / simple，降噪 1.00。关闭原角色和额外风格槽。推荐完整头部档。换装时保留金色发饰与蓝色小坠。核对泪痣请用正脸近景，双眼清晰，发丝避开本人左眼外角下方，痣在画面右侧。远景难以看清。",
+      "aliases": []
     },
     {
       "work": "凡人修仙传",
