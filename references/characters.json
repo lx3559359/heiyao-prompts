@@ -4747,6 +4747,22 @@
     },
     {
       "work": "神印王座",
+      "name": "白玥",
+      "base": "Krea 2",
+      "trigger": "hybaiyue3d",
+      "short": "hybaiyue3d, Throne of Seal Chinese 3D donghua style",
+      "head": "hybaiyue3d, Throne of Seal Chinese 3D donghua style, a soft oval face, slim curved brows, reddish brown eyes with dark upper lashes, small straight nose, rose lips, one tiny dark mole below the outer corner of her left eye, center-parted dark hair in a low bun, a silver circlet with a central blue diamond drop",
+      "form": "雪地重逢至雪夜谈话阶段",
+      "version": "v003",
+      "source": "《神印王座》COS 白玥 角色 LoRA · Krea 2 v003",
+      "default": true,
+      "short_status": "已实测。简短档可配合发型和衣装描述，左眼下小痣还原不稳定。",
+      "head_status": "已实测。完整档可加强发髻与额饰特征，左眼下小痣仍可能缺失或偏移。",
+      "advisory": "融合角色 1.00，四步加速另挂 1.00。换装优先用简短档，另写发型、领口、袖型和鞋靴。完整档含银冠和额坠，换装时可能保留额饰。左眼外下方的小痣位置与可见性不稳定，近景请核对侧别与距离。",
+      "aliases": []
+    },
+    {
+      "work": "神印王座",
       "name": "陈樱儿",
       "base": "Krea 2",
       "trigger": "yingeryva",
