@@ -4132,6 +4132,22 @@
       "aliases": []
     },
     {
+      "work": "武庚纪",
+      "name": "随风起舞",
+      "base": "Krea 2",
+      "trigger": "hysuifengqiwu3d",
+      "short": "hysuifengqiwu3d, Wu Geng Ji Chinese 3D donghua style",
+      "head": "hysuifengqiwu3d, Wu Geng Ji Chinese 3D donghua style, a sharply tapered face, tall pointed ears, straight gray-green fringe and long dark teal hair, pale luminous blue eyes with heavy dark rims, narrow nose and purple lips",
+      "form": "原装可写不对称深色上衣、象牙白斜襟、尖肩甲和长柄刃。",
+      "version": "v002",
+      "source": "《武庚纪》COS 随风起舞 角色 LoRA · Krea 2 v002",
+      "default": true,
+      "short_status": "已实测，造型细节请参考完整头部档。",
+      "head_status": "已实测，细节表现随镜头和光线变化。",
+      "advisory": "角色与四步加速各 1.00。原装可写不对称深色上衣、象牙白斜襟、尖肩甲和长柄刃。换装可明确柔软面料和落肩剪裁。短档有时出现冠饰，完整档更容易保留齐刘海，唇色可能偏深。",
+      "aliases": []
+    },
+    {
       "work": "灵境行者",
       "name": "关雅",
       "base": "Krea 2",
@@ -4951,6 +4967,22 @@
       "short_status": "已实测。简短档可配合发型和衣装描述，左眼下小痣还原不稳定。",
       "head_status": "已实测。完整档可加强发髻与额饰特征，左眼下小痣仍可能缺失或偏移。",
       "advisory": "融合角色 1.00，四步加速另挂 1.00。换装优先用简短档，另写发型、领口、袖型和鞋靴。完整档含银冠和额坠，换装时可能保留额饰。左眼外下方的小痣位置与可见性不稳定，近景请核对侧别与距离。",
+      "aliases": []
+    },
+    {
+      "work": "神印王座",
+      "name": "蓝研雨",
+      "base": "Krea 2",
+      "trigger": "hylanyanyu3d",
+      "short": "hylanyanyu3d, Throne of Seal Chinese 3D donghua style",
+      "head": "hylanyanyu3d, Throne of Seal Chinese 3D donghua style, a softly tapered oval face, slim curved brows, blue almond eyes with dark upper lashes, a small straight nose and muted rose lips, side-parted periwinkle blue hair with curved cheek strands gathered into a low braided bun, gold temple clips, a slender gold brow chain with one central turquoise jewel, long turquoise drop earrings",
+      "form": "原装可写金边深蓝长外衣、白色高领、金色肩甲和蓝晶法杖。",
+      "version": "v002",
+      "source": "《神印王座》COS 蓝研雨 角色 LoRA · Krea 2 v002",
+      "default": true,
+      "short_status": "已实测，造型细节请参考完整头部档。",
+      "head_status": "已实测，细节表现随镜头和光线变化。",
+      "advisory": "角色与四步加速各 1.00。原装可写金边深蓝长外衣、白色高领、金色肩甲和蓝晶法杖。换装时明确新衣的领口和肩线。无领款有时会带回金边或肩甲，近景建议用完整头部档。",
       "aliases": []
     },
     {
